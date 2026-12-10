@@ -24,7 +24,7 @@
   --m:5vw; --g:max(1vw,12px); --cols:12;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
 body{font-family:"Rubik",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5;font-size:clamp(15px,1.05vw,18px)}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
@@ -47,10 +47,12 @@ section{padding-block:calc(var(--m)*1.2)}
 .on-cream{background:var(--cream)}
 
 /* narx: Sausage, butun 3X, "000" 2X tepada, "so'm" X Rubik Medium */
-.price{font-family:"Sausages",Impact,sans-serif;display:inline-grid;grid-template-columns:auto auto;grid-template-rows:auto auto;line-height:.74;color:#fff;text-shadow:.06em .06em 0 var(--red-dark);font-size:var(--x,28px);white-space:nowrap;width:max-content;align-self:flex-start;margin-block:.15em .1em}
-.price b{font-weight:400;font-size:3em;grid-row:1/3}
-.price sup{font-size:2em;margin-left:.06em;align-self:start;vertical-align:baseline}
-.price i{font-style:normal;font-family:"Rubik";font-weight:500;font-size:1em;margin-left:.12em;text-shadow:none;line-height:1;align-self:end;margin-bottom:-.05em}
+/* narx: Sausages (ichki ascent/descent 2em; glif 0.75em yuqori) — quti glif bilan aniq bir xil */
+.price{font-family:"Sausages",Impact,sans-serif;display:inline-flex;align-items:stretch;color:#fff;text-shadow:.06em .06em 0 var(--red-dark);font-size:var(--x,28px);white-space:nowrap;width:max-content;align-self:flex-start;margin-block:.35em .2em;line-height:1.5}
+.price b{font-weight:400;font-size:3em;line-height:1.5;margin-top:-.02em;margin-bottom:-.68em}
+.price .r{position:relative;display:flex;flex-direction:column;margin-left:.08em}
+.price sup{font-size:1.85em;line-height:1.5;margin-top:-.02em;margin-bottom:-.68em;vertical-align:baseline}
+.price i{position:absolute;left:.05em;bottom:-.14em;font-style:normal;font-family:"Rubik",sans-serif;font-weight:500;font-size:1em;line-height:1;text-shadow:none}
 .price.red{color:var(--red);text-shadow:.06em .06em 0 #F3C9CB}
 
 /* header */
@@ -58,8 +60,8 @@ header{position:sticky;top:0;z-index:10;background:var(--red);color:#fff}
 header .grid{align-items:center;height:64px}
 header .logo{grid-column:span 3}
 header .logo img{height:30px;width:auto}
-header nav{grid-column:span 9;display:flex;justify-content:flex-end;gap:clamp(12px,2vw,36px);font-weight:500;font-size:15px}
-header nav a{text-decoration:none;opacity:.92}
+header nav{display:flex;justify-content:flex-end;gap:clamp(12px,2vw,36px);font-weight:500;font-size:15px}
+header nav a{text-decoration:none;opacity:.92;white-space:nowrap}
 header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
 
 /* hero */
@@ -75,6 +77,22 @@ header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;margin-left:.6em}
 .btn.red{background:var(--red);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.55em;min-height:48px;white-space:nowrap}
+.ico{width:1.25em;height:1.25em;flex:none;fill:currentColor}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7em;margin-top:1.6em}
+.cta-row .btn{margin:0}
+header .follow{display:inline-flex;align-items:center;gap:.45em;background:#fff;color:var(--red);border-radius:999px;padding:.5em 1em;text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap}
+header .right{grid-column:span 9;display:flex;justify-content:flex-end;align-items:center;gap:clamp(12px,2vw,36px)}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7em;margin-top:1.6em}
+.soc{display:flex;align-items:center;gap:.8em;background:#fff;color:var(--ink);border-radius:18px;padding:.9em 1.1em;text-decoration:none;transition:transform .15s}
+.soc:hover{transform:translateY(-2px)}
+.soc .ico{width:2em;height:2em;color:var(--red)}
+.soc b{display:block;font-weight:500;line-height:1.2}
+.soc small{display:block;color:var(--mute);font-size:.85em;line-height:1.3}
+.soc.ig{background:linear-gradient(135deg,#FFE3C2,#fff 55%)}
+footer .f2 .fsoc{display:inline-flex;gap:14px;margin-left:18px;vertical-align:middle}
+footer .fsoc a{display:inline-flex;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);align-items:center;justify-content:center}
+footer .fsoc .ico{width:18px;height:18px}
 
 /* raqamlar paneli */
 .facts{background:var(--red-dark);color:#fff;padding-block:max(calc(var(--m)*.5),28px)}
@@ -106,7 +124,7 @@ header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px
 .daily.a .count{color:var(--red)}
 .daily ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5em}
 .daily li{background:var(--cream);color:var(--red);border-radius:999px;padding:.35em .9em;font-size:.92em;font-weight:500}
-.daily.b .price{--x:clamp(14px,1.1vw,19px);text-shadow:.06em .06em 0 #B4520C}
+.daily.b .price{--x:clamp(18px,1.6vw,26px);text-shadow:.06em .06em 0 #B4520C}
 .daily small{opacity:.85}
 
 /* kalendar */
@@ -130,8 +148,10 @@ header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px
 .rules{grid-column:span 6;list-style:none;display:flex;flex-direction:column}
 .rules li{padding:1em 0 1em 2.4em;border-bottom:1px solid var(--line);position:relative}
 .rules li::before{content:"";position:absolute;left:0;top:1.15em;width:1.3em;height:1em;background:url(assets/img/al-sahiy-simvol-qizil.svg) no-repeat center/contain}
-.voucher{grid-column:span 6;border-radius:22px;background:var(--red);color:#fff;padding:clamp(22px,2.4vw,44px);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.9em;border:2px dashed rgba(255,255,255,.55);outline:10px solid var(--red);outline-offset:-1px}
+.voucher{grid-column:span 6;border-radius:22px;background:var(--red);color:#fff;padding:clamp(22px,2.4vw,44px);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.9em;align-self:start}
+.voucher::before{content:"";position:absolute;inset:10px;border:2px dashed rgba(255,255,255,.55);border-radius:14px;pointer-events:none}
 .voucher .price{--x:clamp(20px,2vw,34px)}
+.voucher .tag{color:#fff;margin-bottom:0}
 .voucher .heart{position:absolute;right:-40px;bottom:-40px;width:240px;opacity:.12}
 .voucher a{font-weight:500}
 
@@ -139,12 +159,13 @@ header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px
 .idea{grid-column:2/span 10;text-align:center}
 .idea .q{font-family:"Longreach";text-transform:uppercase;font-size:clamp(30px,3.6vw,64px);line-height:1.02;color:var(--red)}
 .idea p{max-width:60ch;margin:1.4em auto 0;color:var(--mute)}
+.idea p.q{margin:0 auto;max-width:none;color:var(--red)}
 .dasturxon-img{grid-column:1/-1;border-radius:22px;overflow:hidden;margin-top:calc(var(--g)*3);aspect-ratio:21/8}
 .dasturxon-img img{width:100%;height:100%;object-fit:cover}
 
 /* QR + instagram */
 .share-text{grid-column:span 7;align-self:center}
-.share-qr{grid-column:9/span 4;background:#fff;border-radius:22px;padding:clamp(18px,1.8vw,30px);text-align:center;color:var(--ink)}
+.share-qr{grid-column:9/span 4;align-self:center;background:#fff;border-radius:22px;padding:clamp(18px,1.8vw,30px);text-align:center;color:var(--ink)}
 .share-qr img{width:100%;image-rendering:pixelated}
 .share-qr p{font-size:.9em;margin-top:.6em;color:var(--mute);word-break:break-all}
 
@@ -155,41 +176,63 @@ footer .f1{grid-column:span 4}
 footer .f2{grid-column:span 8;text-align:right;opacity:.85}
 
 /* planshet */
+@media (max-width:1100px){
+  header nav{display:none}
+}
 @media (max-width:1024px){
   .fact{grid-column:span 6}
-  .step,.prize{grid-column:span 6}
+  .step{grid-column:span 6}
   .step:last-child{grid-column:1/-1}
-  .prize:last-child{grid-column:3/span 8}
+  .prize{grid-column:span 4}
+  .cal .day[data-from="30"]{grid-column:1/-1}
+  .socials{grid-template-columns:1fr}
   .day{grid-column:span 4}.day.wide{grid-column:span 8}
 }
 /* mobil: 6 ustun */
 @media (max-width:760px){
   :root{--m:6vw;--cols:6;--g:12px}
   header nav{display:none}
-  header .logo{grid-column:1/-1}
+  header .logo{grid-column:span 3}
+  header .right{grid-column:span 3}
+  .socials{grid-template-columns:1fr}
+  footer .f2 .fsoc{margin:12px 0 0;display:flex}
   .hero-text,.hero-img,.step,.prize,.prize:last-child,.step:last-child,.daily,.rules,.voucher,.share-text,.share-qr,.idea,.timer{grid-column:1/-1}
   .hero-img{max-width:520px;justify-self:center}
   .fact{grid-column:span 3;min-height:96px}
-  .day,.day.wide{grid-column:span 3}
+  .day,.day.wide,.cal .day[data-from="30"]{grid-column:span 3}
   .share-qr{max-width:320px;justify-self:center;width:100%}
   .dasturxon-img{aspect-ratio:4/3}
   footer .f1,footer .f2{grid-column:1/-1;text-align:left}
   .btn.ghost{margin-left:0;margin-top:.6em}
 }
+@media (max-width:400px){
+  .fact .price{--x:11px}
+  .fact .big{font-size:30px}
+}
 @media print{header{position:static}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.6 8.2-1.9 9c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.7-.6.1-1l11.6-4.5c.6-.2 1 .1.8 1.3z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 0C7.4 0 3.7 3.7 3.7 8.3 3.7 14.5 12 24 12 24s8.3-9.5 8.3-15.7C20.3 3.7 16.6 0 12 0zm0 11.6a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6z"/></symbol>
+  <symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8l1.4-1.4a7 7 0 0 1 0-10zM18.4 5.6 17 7a7 7 0 0 1 0 10l1.4 1.4a9 9 0 0 0 0-12.8z"/></symbol>
+</svg>
 
 <header>
   <div class="grid">
     <a class="logo" href="#" aria-label="Al-Sahiy"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></a>
-    <nav>
-      <a href="#qanday">Qanday qatnashaman</a>
-      <a href="#sovgalar">Sovg'alar</a>
-      <a href="#kalendar">Kalendar</a>
-      <a href="#shartlar">Shartlar</a>
-    </nav>
+    <div class="right">
+      <nav>
+        <a href="#qanday">Qanday qatnashaman</a>
+        <a href="#sovgalar">Sovg'alar</a>
+        <a href="#kalendar">Kalendar</a>
+        <a href="#shartlar">Shartlar</a>
+      </nav>
+      <a class="follow" href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Obuna bo'ling</a>
+    </div>
   </div>
 </header>
 
@@ -204,7 +247,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
       <h1 class="h-display">Sahiy<br>dasturxon</h1>
       <p class="slogan">Dasturxoningizga baraka,<br>uyingizga sovg'a!</p>
       <p class="lead">Yangi yil dasturxonida siz oilangizga sahiylik qilasiz. Al-Sahiy esa sizga sahiylik qiladi.</p>
-      <a class="btn" href="#qanday">Qanday qatnashaman?</a><a class="btn ghost" href="#sovgalar">Sovg'alarni ko'rish</a>
+      <div class="cta-row"><a class="btn" href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-live"/></svg>Jonli efirni kuzatish</a><a class="btn ghost" href="#qanday">Qanday qatnashaman?</a></div>
     </div>
     <div class="hero-img">
       <img src="assets/img/uchala-sovga.webp" width="1118" height="649" alt="Kir yuvish mashinasi, televizor va muzlatgich — yirik sovg'alar">
@@ -215,7 +258,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
 <!-- RAQAMLAR -->
 <div class="facts">
   <div class="grid">
-    <div class="fact"><span class="price"><b>200</b><sup>000</sup><i>so'm</i></span><p>bitta chekda xarid = 1 kupon</p></div>
+    <div class="fact"><span class="price"><b>200</b><span class="r"><sup>000</sup><i>so'm</i></span></span><p>bitta chekda xarid = 1 kupon</p></div>
     <div class="fact"><span class="big">21:00</span><p>har kuni Instagram efirida sovg'alar o'ynaladi</p></div>
     <div class="fact"><span class="big">26–28 dek</span><p>3 ta yirik sovg'a — uyingizga olib boramiz</p></div>
     <div class="fact"><span class="big">15+</span><p>mahsulotga sahiy narx</p></div>
@@ -293,7 +336,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
     <div class="daily b">
       <span class="count">5 ta</span>
       <h3 class="h3">"Sahiy taom" restoraniga vaucher</h3>
-      <span class="price"><b>100</b><sup>000</sup><i>so'm</i></span>
+      <span class="price"><b>100</b><span class="r"><sup>000</sup><i>so'm</i></span></span>
       <small>400 000 so'mlik va undan katta buyurtmaga · 2027-yil 20-yanvargacha amal qiladi</small>
     </div>
   </div>
@@ -311,6 +354,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
       <span class="tag" id="timer-label">Bugungi efirgacha</span>
       <span class="t" id="timer-t">--:--:--</span>
       <p id="timer-note">Kuponingizni tashlashga ulguring.</p>
+      <a class="btn red" style="margin-top:.4em;align-self:flex-start" href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Instagram'da kuzatish</a>
     </div>
     <div class="cal">
       <div class="day wide" data-from="10" data-to="25"><span class="d">10–25<small>dekabr</small></span><p>Har kuni: 2 ta sovg'a to'plami + 5 ta restoran vaucheri</p><span class="live">Efir 21:00</span></div>
@@ -341,7 +385,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
     <div class="voucher">
       <img class="heart" src="assets/img/al-sahiy-simvol-oq.svg" alt="">
       <span class="tag">"Sahiy taom" vaucheri</span>
-      <span class="price"><b>100</b><sup>000</sup><i>so'm</i></span>
+      <span class="price"><b>100</b><span class="r"><sup>000</sup><i>so'm</i></span></span>
       <p class="h3">chegirma</p>
       <p>400 000 so'mlik va undan katta buyurtmaga amal qiladi.</p>
       <p>Muddati: <b>2027-yil 20-yanvargacha</b>.</p>
@@ -367,9 +411,14 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
   <div class="grid">
     <div class="share-text">
       <span class="tag">Efirni o'tkazib yubormang</span>
-      <h2 class="h2">@al_sahiyuz sahifasini kuzatib boring</h2>
+      <h2 class="h2">Obuna bo'ling va efirni kuzating</h2>
       <p class="lead" style="margin-top:.8em">G'oliblar har kuni 21:00 da efirda e'lon qilinadi. Sahifani yaqinlaringizga ham ulashing — QR kodni skanerlang.</p>
-      <a class="btn" href="https://instagram.com/al_sahiyuz" target="_blank" rel="noopener">Instagram'da ochish</a>
+      <div class="socials">
+        <a class="soc ig" href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg><span><b>Instagram'da obuna bo'lish</b><small>@al_sahiyuz · jonli efir 21:00</small></span></a>
+        <a class="soc" href="https://t.me/al_sahiyUZB" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span><b>Telegram kanal</b><small>@al_sahiyUZB</small></span></a>
+        <a class="soc" href="https://www.facebook.com/profile.php?id=61556144034583" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg><span><b>Facebook</b><small>Al-Sahiy sahifasi</small></span></a>
+        <a class="soc" href="https://maps.app.goo.gl/xz7z1r9mDHt3H8Rp8" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Do'kon manzili</b><small>Al-Sahiy, G'azalkent · xaritada</small></span></a>
+      </div>
     </div>
     <div class="share-qr">
       <img src="assets/img/qr.svg" alt="Sahiy dasturxon sahifasiga QR kod" width="300" height="300">
@@ -383,7 +432,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
 <footer>
   <div class="grid">
     <div class="f1"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></div>
-    <div class="f2">"Sahiy dasturxon" · 10–30 dekabr 2026 · Al-Sahiy supermarketi, G'azalkent · #SahiyDasturxon</div>
+    <div class="f2">"Sahiy dasturxon" · 10–30 dekabr 2026 · Al-Sahiy supermarketi, G'azalkent · #SahiyDasturxon<span class="fsoc"><a href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://t.me/al_sahiyUZB" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></a><a href="https://www.facebook.com/profile.php?id=61556144034583" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg></a><a href="https://maps.app.goo.gl/xz7z1r9mDHt3H8Rp8" target="_blank" rel="noopener" aria-label="Lokatsiya"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></a></span></div>
   </div>
 </footer>
 
