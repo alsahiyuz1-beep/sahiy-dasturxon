@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahiy dasturxon — Al-Sahiy</title>
+<meta name="description" content="Sahiy dasturxon: 10–30 dekabr Al-Sahiy supermarketida har 200 000 so'mlik xaridga kupon, har kuni 21:00 da sovg'alar, 26–28 dekabr yirik sovg'alar.">
+<meta property="og:title" content="Sahiy dasturxon — dasturxoningizga baraka, uyingizga sovg'a">
+<meta property="og:description" content="10–30 dekabr · Al-Sahiy, G'azalkent. Har 200 000 so'mlik xaridga kupon.">
+<meta property="og:image" content="assets/img/uchala-sovga.webp">
+<meta name="theme-color" content="#C92C35">
+<link rel="icon" href="assets/img/al-sahiy-simvol-qizil.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Longreach-Regular.otf" as="font" type="font/otf" crossorigin>
+<style>
+@font-face{font-family:"Longreach";src:url(assets/fonts/Longreach-Regular.otf) format("opentype");font-display:swap}
+@font-face{font-family:"Sausages";src:url(assets/fonts/Sausages-Regular.otf) format("opentype");font-display:swap}
+@font-face{font-family:"Rubik";src:url(assets/fonts/Rubik-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Rubik";src:url(assets/fonts/Rubik-Medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Rubik";src:url(assets/fonts/Rubik-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+
+:root{
+  --red:#C92C35; --red-dark:#600E14; --orange:#F48124; --cream:#FFF6EF; --ink:#2A1A1B; --mute:#7A6466; --line:#F1DEDC;
+  /* Al-Sahiy modulli panjara: hoshiya 5%, ustun orasi 1%, 12 ustun (mobil 6) */
+  --m:5vw; --g:max(1vw,12px); --cols:12;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Rubik",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5;font-size:clamp(15px,1.05vw,18px)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+
+/* panjara */
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:var(--g);row-gap:var(--g);padding-inline:var(--m)}
+.s1{grid-column:span 1}.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}
+.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:1/-1}
+section{padding-block:calc(var(--m)*1.2)}
+
+/* tipografika */
+.h-display,.h2,.h3,.tag{font-family:"Longreach",Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.h-display{font-size:clamp(56px,9.4vw,168px)}
+.h2{font-size:clamp(34px,4.4vw,78px);color:var(--red)}
+.h3{font-size:clamp(24px,2.2vw,38px)}
+.tag{font-size:clamp(15px,1.15vw,20px);letter-spacing:.06em;color:var(--red);margin-bottom:.9em;display:block}
+.lead{font-size:clamp(17px,1.35vw,23px);max-width:46ch}
+.on-red{background:var(--red);color:#fff}
+.on-red .h2,.on-red .tag{color:#fff}
+.on-cream{background:var(--cream)}
+
+/* narx: Sausage, butun 3X, "000" 2X tepada, "so'm" X Rubik Medium */
+.price{font-family:"Sausages",Impact,sans-serif;display:inline-grid;grid-template-columns:auto auto;grid-template-rows:auto auto;line-height:.74;color:#fff;text-shadow:.06em .06em 0 var(--red-dark);font-size:var(--x,28px);white-space:nowrap;width:max-content;align-self:flex-start;margin-block:.15em .1em}
+.price b{font-weight:400;font-size:3em;grid-row:1/3}
+.price sup{font-size:2em;margin-left:.06em;align-self:start;vertical-align:baseline}
+.price i{font-style:normal;font-family:"Rubik";font-weight:500;font-size:1em;margin-left:.12em;text-shadow:none;line-height:1;align-self:end;margin-bottom:-.05em}
+.price.red{color:var(--red);text-shadow:.06em .06em 0 #F3C9CB}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--red);color:#fff}
+header .grid{align-items:center;height:64px}
+header .logo{grid-column:span 3}
+header .logo img{height:30px;width:auto}
+header nav{grid-column:span 9;display:flex;justify-content:flex-end;gap:clamp(12px,2vw,36px);font-weight:500;font-size:15px}
+header nav a{text-decoration:none;opacity:.92}
+header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-top:calc(var(--m)*.8)}
+.hero .heart-bg{position:absolute;right:-8vw;top:-6vw;width:62vw;opacity:.1;pointer-events:none}
+.hero .grid{position:relative;align-items:end}
+.hero-text{grid-column:1/span 7;align-self:center}
+.hero-text .when{display:inline-flex;gap:.6em;align-items:center;background:#fff;color:var(--red);font-weight:500;border-radius:999px;padding:.45em 1.1em;margin-bottom:1.4em;font-size:clamp(14px,1vw,17px)}
+.hero-text .slogan{font-family:"Longreach";text-transform:uppercase;font-size:clamp(22px,2.4vw,42px);line-height:1;margin:.5em 0 .6em}
+.hero-img{grid-column:8/-1}
+.hero-img img{filter:drop-shadow(0 30px 30px rgba(96,14,20,.45))}
+.btn{display:inline-block;font-family:"Rubik";font-weight:500;text-decoration:none;background:#fff;color:var(--red);padding:.85em 1.6em;border-radius:999px;margin-top:1.6em;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;margin-left:.6em}
+.btn.red{background:var(--red);color:#fff}
+
+/* raqamlar paneli */
+.facts{background:var(--red-dark);color:#fff;padding-block:max(calc(var(--m)*.5),28px)}
+.fact{grid-column:span 3;border-left:2px solid rgba(255,255,255,.25);padding-left:1.1em;display:flex;flex-direction:column;justify-content:space-between;gap:.6em;min-height:118px}
+.fact .big{font-family:"Longreach";font-size:clamp(34px,3.2vw,58px);line-height:.9}
+.fact .price{--x:clamp(14px,1.15vw,20px)}
+.fact p{font-size:clamp(14px,.95vw,16px);opacity:.9}
+
+/* qadamlar */
+.step{grid-column:span 4;background:var(--cream);border-radius:22px;padding:clamp(22px,2.2vw,40px);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.8em}
+.step .n{font-family:"Longreach";font-size:clamp(70px,7vw,120px);line-height:.8;color:var(--red)}
+.step .h3{color:var(--ink)}
+.step .price{--x:16px}
+.step-intro{grid-column:1/-1;margin-bottom:calc(var(--g)*2)}
+
+/* sovg'alar */
+.prize{grid-column:span 4;background:#fff;color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.prize .pic{background:radial-gradient(circle at 50% 60%,#fff 0 40%,#FBE7E6 75%);aspect-ratio:1/1;position:relative}
+.prize .pic img{position:absolute;inset:9%;width:82%;height:82%;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(96,14,20,.18))}
+.prize .body{padding:clamp(18px,1.8vw,32px);display:flex;flex-direction:column;gap:.5em;flex:1}
+.prize .date{font-family:"Longreach";color:var(--red);font-size:clamp(20px,1.6vw,28px)}
+.prize .h3{line-height:1}
+.prize .meta{color:var(--mute);font-size:.92em;margin-top:auto;padding-top:.8em;border-top:1px solid var(--line)}
+
+.daily{grid-column:span 6;border-radius:22px;padding:clamp(22px,2.4vw,44px);display:flex;flex-direction:column;gap:.9em}
+.daily.a{background:#fff;color:var(--ink)}
+.daily.b{background:var(--orange);color:#fff}
+.daily .count{font-family:"Longreach";font-size:clamp(64px,6vw,110px);line-height:.8}
+.daily.a .count{color:var(--red)}
+.daily ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5em}
+.daily li{background:var(--cream);color:var(--red);border-radius:999px;padding:.35em .9em;font-size:.92em;font-weight:500}
+.daily.b .price{--x:clamp(14px,1.1vw,19px);text-shadow:.06em .06em 0 #B4520C}
+.daily small{opacity:.85}
+
+/* kalendar */
+.cal{grid-column:1/-1;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--g)}
+.day{grid-column:span 3;border:2px solid var(--line);border-radius:18px;padding:1.2em 1.2em 1.4em;display:flex;flex-direction:column;gap:.5em;background:#fff}
+.day .d{font-family:"Longreach";font-size:clamp(30px,2.8vw,50px);line-height:.9;color:var(--red)}
+.day .d small{font-size:.45em;display:block;color:var(--ink);opacity:.6;margin-top:.45em}
+.day.hot{background:var(--red);border-color:var(--red);color:#fff}
+.day.hot .d,.day.hot .d small{color:#fff}
+.day.wide{grid-column:span 6}
+.day.today{box-shadow:0 0 0 4px var(--orange)}
+.day .live{font-size:.85em;color:var(--mute)}
+.day.hot .live{color:#fff;opacity:.85}
+
+/* efir taymeri */
+.timer{grid-column:span 5;background:#fff;color:var(--red);border-radius:22px;padding:clamp(20px,2vw,36px);display:flex;flex-direction:column;gap:.6em;align-self:start}
+.timer .t{font-family:"Longreach";font-size:clamp(48px,4.6vw,84px);line-height:.85;font-variant-numeric:tabular-nums}
+.timer p{color:var(--ink)}
+
+/* shartlar */
+.rules{grid-column:span 6;list-style:none;display:flex;flex-direction:column}
+.rules li{padding:1em 0 1em 2.4em;border-bottom:1px solid var(--line);position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:1.15em;width:1.3em;height:1em;background:url(assets/img/al-sahiy-simvol-qizil.svg) no-repeat center/contain}
+.voucher{grid-column:span 6;border-radius:22px;background:var(--red);color:#fff;padding:clamp(22px,2.4vw,44px);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.9em;border:2px dashed rgba(255,255,255,.55);outline:10px solid var(--red);outline-offset:-1px}
+.voucher .price{--x:clamp(20px,2vw,34px)}
+.voucher .heart{position:absolute;right:-40px;bottom:-40px;width:240px;opacity:.12}
+.voucher a{font-weight:500}
+
+/* g'oya */
+.idea{grid-column:2/span 10;text-align:center}
+.idea .q{font-family:"Longreach";text-transform:uppercase;font-size:clamp(30px,3.6vw,64px);line-height:1.02;color:var(--red)}
+.idea p{max-width:60ch;margin:1.4em auto 0;color:var(--mute)}
+.dasturxon-img{grid-column:1/-1;border-radius:22px;overflow:hidden;margin-top:calc(var(--g)*3);aspect-ratio:21/8}
+.dasturxon-img img{width:100%;height:100%;object-fit:cover}
+
+/* QR + instagram */
+.share-text{grid-column:span 7;align-self:center}
+.share-qr{grid-column:9/span 4;background:#fff;border-radius:22px;padding:clamp(18px,1.8vw,30px);text-align:center;color:var(--ink)}
+.share-qr img{width:100%;image-rendering:pixelated}
+.share-qr p{font-size:.9em;margin-top:.6em;color:var(--mute);word-break:break-all}
+
+footer{background:var(--red-dark);color:#fff;padding-block:calc(var(--m)*.5);font-size:.9em}
+footer .grid{align-items:center}
+footer img{height:26px;width:auto}
+footer .f1{grid-column:span 4}
+footer .f2{grid-column:span 8;text-align:right;opacity:.85}
+
+/* planshet */
+@media (max-width:1024px){
+  .fact{grid-column:span 6}
+  .step,.prize{grid-column:span 6}
+  .step:last-child{grid-column:1/-1}
+  .prize:last-child{grid-column:3/span 8}
+  .day{grid-column:span 4}.day.wide{grid-column:span 8}
+}
+/* mobil: 6 ustun */
+@media (max-width:760px){
+  :root{--m:6vw;--cols:6;--g:12px}
+  header nav{display:none}
+  header .logo{grid-column:1/-1}
+  .hero-text,.hero-img,.step,.prize,.prize:last-child,.step:last-child,.daily,.rules,.voucher,.share-text,.share-qr,.idea,.timer{grid-column:1/-1}
+  .hero-img{max-width:520px;justify-self:center}
+  .fact{grid-column:span 3;min-height:96px}
+  .day,.day.wide{grid-column:span 3}
+  .share-qr{max-width:320px;justify-self:center;width:100%}
+  .dasturxon-img{aspect-ratio:4/3}
+  footer .f1,footer .f2{grid-column:1/-1;text-align:left}
+  .btn.ghost{margin-left:0;margin-top:.6em}
+}
+@media print{header{position:static}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="grid">
+    <a class="logo" href="#" aria-label="Al-Sahiy"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></a>
+    <nav>
+      <a href="#qanday">Qanday qatnashaman</a>
+      <a href="#sovgalar">Sovg'alar</a>
+      <a href="#kalendar">Kalendar</a>
+      <a href="#shartlar">Shartlar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero on-red">
+  <img class="heart-bg" src="assets/img/al-sahiy-simvol-oq.svg" alt="">
+  <div class="grid">
+    <div class="hero-text">
+      <span class="when">10–30 dekabr 2026 · Al-Sahiy, G'azalkent</span>
+      <h1 class="h-display">Sahiy<br>dasturxon</h1>
+      <p class="slogan">Dasturxoningizga baraka,<br>uyingizga sovg'a!</p>
+      <p class="lead">Yangi yil dasturxonida siz oilangizga sahiylik qilasiz. Al-Sahiy esa sizga sahiylik qiladi.</p>
+      <a class="btn" href="#qanday">Qanday qatnashaman?</a><a class="btn ghost" href="#sovgalar">Sovg'alarni ko'rish</a>
+    </div>
+    <div class="hero-img">
+      <img src="assets/img/uchala-sovga.webp" width="1118" height="649" alt="Kir yuvish mashinasi, televizor va muzlatgich — yirik sovg'alar">
+    </div>
+  </div>
+</section>
+
+<!-- RAQAMLAR -->
+<div class="facts">
+  <div class="grid">
+    <div class="fact"><span class="price"><b>200</b><sup>000</sup><i>so'm</i></span><p>bitta chekda xarid = 1 kupon</p></div>
+    <div class="fact"><span class="big">21:00</span><p>har kuni Instagram efirida sovg'alar o'ynaladi</p></div>
+    <div class="fact"><span class="big">26–28 dek</span><p>3 ta yirik sovg'a — uyingizga olib boramiz</p></div>
+    <div class="fact"><span class="big">15+</span><p>mahsulotga sahiy narx</p></div>
+  </div>
+</div>
+
+<!-- QANDAY QATNASHAMAN -->
+<section id="qanday">
+  <div class="grid">
+    <div class="step-intro">
+      <span class="tag">Qoida bitta</span>
+      <h2 class="h2">Sovrinli bo'lish uchun 3 qadam</h2>
+    </div>
+    <div class="step">
+      <span class="n">1</span>
+      <h3 class="h3">Xarid qiling</h3>
+      <p>Bitta chekda <b>200 000 so'm va undan ko'p</b> xarid qiling. Har 200 000 so'mlik chekka — bitta kupon.</p>
+    </div>
+    <div class="step">
+      <span class="n">2</span>
+      <h3 class="h3">Kuponni to'ldiring</h3>
+      <p>Chekingizni axborot zonasiga ko'rsating. Kuponga ismingiz va telefon raqamingizni yozing.</p>
+    </div>
+    <div class="step">
+      <span class="n">3</span>
+      <h3 class="h3">Barabanga tashlang</h3>
+      <p>Kuponni kirishdagi barabanga tashlang va har kuni 21:00 da <b>@al_sahiyuz</b> efirini kuzating.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOVG'ALAR -->
+<section id="sovgalar" class="on-red">
+  <div class="grid">
+    <div class="s12" style="margin-bottom:calc(var(--g)*2)">
+      <span class="tag">26, 27 va 28-dekabr</span>
+      <h2 class="h2">Yirik sovg'alar</h2>
+      <p class="lead" style="margin-top:.8em">Har kuni bittadan yirik sovg'a efirda o'ynaladi. G'olibning uyiga sovg'ani jamoamiz bilan o'zimiz olib boramiz.</p>
+    </div>
+    <article class="prize">
+      <div class="pic"><img src="assets/img/kir-mashina.webp" width="700" height="940" alt="8 kg li kir yuvish mashinasi" loading="lazy"></div>
+      <div class="body">
+        <span class="date">26-dekabr</span>
+        <h3 class="h3">8 kg li kir yuvish mashinasi</h3>
+        <p class="meta">27-dekabr uyingizga olib boriladi</p>
+      </div>
+    </article>
+    <article class="prize">
+      <div class="pic"><img src="assets/img/televizor.webp" width="760" height="660" alt="55 dyuymli televizor" loading="lazy"></div>
+      <div class="body">
+        <span class="date">27-dekabr</span>
+        <h3 class="h3">55 dyuymli televizor</h3>
+        <p class="meta">28-dekabr uyingizga olib boriladi</p>
+      </div>
+    </article>
+    <article class="prize">
+      <div class="pic"><img src="assets/img/muzlatgich.webp" width="297" height="645" alt="401 litrli muzlatgich" loading="lazy"></div>
+      <div class="body">
+        <span class="date">28-dekabr</span>
+        <h3 class="h3">401 litrli muzlatgich</h3>
+        <p class="meta">29-dekabr uyingizga olib boriladi</p>
+      </div>
+    </article>
+
+    <div class="s12" style="margin-top:calc(var(--g)*4);margin-bottom:calc(var(--g)*1)">
+      <span class="tag">Har kuni 21:00 da efirda</span>
+      <h2 class="h2">Har kungi sovg'alar</h2>
+    </div>
+    <div class="daily a">
+      <span class="count">2 ta</span>
+      <h3 class="h3">Dasturxon uchun sovg'a to'plami</h3>
+      <p>Ro'zg'orga kerakli, barakali sovg'alar — yil bo'yi dasturxoningizda turadi.</p>
+      <ul><li>Choynak-piyola</li><li>Tarelkalar</li><li>Tuzdon</li><li>Kosalar</li><li>Lagan</li><li>Salat idishlari</li><li>Non savatchasi</li></ul>
+    </div>
+    <div class="daily b">
+      <span class="count">5 ta</span>
+      <h3 class="h3">"Sahiy taom" restoraniga vaucher</h3>
+      <span class="price"><b>100</b><sup>000</sup><i>so'm</i></span>
+      <small>400 000 so'mlik va undan katta buyurtmaga · 2027-yil 20-yanvargacha amal qiladi</small>
+    </div>
+  </div>
+</section>
+
+<!-- KALENDAR -->
+<section id="kalendar" class="on-cream">
+  <div class="grid">
+    <div class="s7" style="margin-bottom:calc(var(--g)*2)">
+      <span class="tag">Kampaniya kalendari</span>
+      <h2 class="h2">Har kuni 21:00 da efir</h2>
+      <p class="lead" style="margin-top:.8em">Sovg'alar Instagram'dagi <b>@al_sahiyuz</b> sahifasida ochiq efirda o'ynaladi.</p>
+    </div>
+    <div class="timer" id="timer" aria-live="polite">
+      <span class="tag" id="timer-label">Bugungi efirgacha</span>
+      <span class="t" id="timer-t">--:--:--</span>
+      <p id="timer-note">Kuponingizni tashlashga ulguring.</p>
+    </div>
+    <div class="cal">
+      <div class="day wide" data-from="10" data-to="25"><span class="d">10–25<small>dekabr</small></span><p>Har kuni: 2 ta sovg'a to'plami + 5 ta restoran vaucheri</p><span class="live">Efir 21:00</span></div>
+      <div class="day hot" data-from="26" data-to="26"><span class="d">26<small>dekabr</small></span><p>+ kir yuvish mashinasi</p><span class="live">Efir 21:00</span></div>
+      <div class="day hot" data-from="27" data-to="27"><span class="d">27<small>dekabr</small></span><p>+ televizor</p><span class="live">Kir yuvish mashinasi uyga yetkaziladi</span></div>
+      <div class="day hot" data-from="28" data-to="28"><span class="d">28<small>dekabr</small></span><p>+ muzlatgich</p><span class="live">Televizor uyga yetkaziladi</span></div>
+      <div class="day" data-from="29" data-to="29"><span class="d">29<small>dekabr</small></span><p>Efir: sovg'a to'plamlari va vaucherlar</p><span class="live">Muzlatgich uyga yetkaziladi</span></div>
+      <div class="day wide" data-from="30" data-to="30"><span class="d">30<small>dekabr</small></span><p>Yakuniy efir</p><span class="live">Efir 21:00</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SHARTLAR -->
+<section id="shartlar">
+  <div class="grid">
+    <div class="s12" style="margin-bottom:calc(var(--g)*2)">
+      <span class="tag">Bilib qo'ying</span>
+      <h2 class="h2">Shartlar</h2>
+    </div>
+    <ul class="rules">
+      <li>Bitta chekda 200 000 so'm va undan ko'p xarid qilgan har bir xaridor kupon oladi.</li>
+      <li>Har bir chek alohida hisoblanadi — ikki chek qo'shilmaydi.</li>
+      <li>Kupon chegirmalar ayirilgandan keyingi to'langan summaga beriladi. To'lov turi ahamiyatga ega emas.</li>
+      <li>Go'sht xaridi ham summaga qo'shiladi.</li>
+      <li>Do'kon xodimlari, firmalar kassasi va ulgurji xaridlar qatnashmaydi.</li>
+      <li>Sovg'alar ochiq efirda o'ynaladi. G'olibni suratga olish faqat uning roziligi bilan.</li>
+    </ul>
+    <div class="voucher">
+      <img class="heart" src="assets/img/al-sahiy-simvol-oq.svg" alt="">
+      <span class="tag">"Sahiy taom" vaucheri</span>
+      <span class="price"><b>100</b><sup>000</sup><i>so'm</i></span>
+      <p class="h3">chegirma</p>
+      <p>400 000 so'mlik va undan katta buyurtmaga amal qiladi.</p>
+      <p>Muddati: <b>2027-yil 20-yanvargacha</b>.</p>
+      <p>Stol band qilish: <a href="tel:+998703045050">+998 70 304 50 50</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- G'OYA -->
+<section class="on-cream">
+  <div class="grid">
+    <div class="idea">
+      <span class="tag">Sahiylikka sahiylik</span>
+      <p class="q">Yilning eng muhim dasturxoni uchun hammasi shu yerda</p>
+      <p>15 dan ortiq mahsulotga sahiy narx qo'yildi. Do'konda Yangi yil dasturxoni uchun mahsulotlar ro'yxati va salat, taom tavsiyalarini ham topasiz.</p>
+    </div>
+    <div class="dasturxon-img"><img src="assets/img/dasturxon.webp" width="1264" height="848" alt="Yangi yil dasturxoni" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ULASHISH / QR -->
+<section class="on-red" id="ulashish">
+  <div class="grid">
+    <div class="share-text">
+      <span class="tag">Efirni o'tkazib yubormang</span>
+      <h2 class="h2">@al_sahiyuz sahifasini kuzatib boring</h2>
+      <p class="lead" style="margin-top:.8em">G'oliblar har kuni 21:00 da efirda e'lon qilinadi. Sahifani yaqinlaringizga ham ulashing — QR kodni skanerlang.</p>
+      <a class="btn" href="https://instagram.com/al_sahiyuz" target="_blank" rel="noopener">Instagram'da ochish</a>
+    </div>
+    <div class="share-qr">
+      <img src="assets/img/qr.svg" alt="Sahiy dasturxon sahifasiga QR kod" width="300" height="300">
+      <p id="page-url">bikromov520-ops.github.io/sahiy-dasturxon</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="grid">
+    <div class="f1"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></div>
+    <div class="f2">"Sahiy dasturxon" · 10–30 dekabr 2026 · Al-Sahiy supermarketi, G'azalkent · #SahiyDasturxon</div>
+  </div>
+</footer>
+
+<script>
+// Toshkent vaqti (UTC+5) bo'yicha bugungi 21:00 efirigacha taymer va bugungi kunni belgilash
+(function(){
+  var START=Date.UTC(2026,11,10,16,0,0), END=Date.UTC(2026,11,30,16,0,0); // 21:00 Toshkent = 16:00 UTC
+  var t=document.getElementById('timer-t'), lab=document.getElementById('timer-label'), note=document.getElementById('timer-note');
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var now=Date.now(), tk=new Date(now+5*3600e3);
+    var next=Date.UTC(tk.getUTCFullYear(),tk.getUTCMonth(),tk.getUTCDate(),16,0,0);
+    if(next<=now) next+=864e5;
+    if(next<START) next=START;
+    if(now>END+3600e3){lab.textContent='Kampaniya yakunlandi';t.textContent='Rahmat!';note.textContent="Ro'zg'oringizga baraka bersin!";return}
+    var live=now>=next-864e5 && now<next-864e5+3600e3 && now>=START;
+    if(live){lab.textContent='Efir hozir!';t.textContent='Jonli';note.textContent='@al_sahiyuz sahifasiga kiring.';return}
+    var s=Math.floor((next-now)/1000), d=Math.floor(s/86400); s%=86400;
+    lab.textContent = next===START && now<START ? 'Birinchi efirgacha' : 'Bugungi efirgacha';
+    t.textContent=(d?d+'k ':'')+pad(Math.floor(s/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60);
+  }
+  tick(); setInterval(tick,1000);
+  var tk=new Date(Date.now()+5*3600e3);
+  if(tk.getUTCFullYear()===2026 && tk.getUTCMonth()===11){
+    var day=tk.getUTCDate();
+    document.querySelectorAll('.day').forEach(function(el){
+      if(day>=+el.dataset.from && day<=+el.dataset.to) el.classList.add('today');
+    });
+  }
+})();
+</script>
+</body>
+</html>
