@@ -2,7 +2,7 @@
 <html lang="uz">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sahiy dasturxon — al-sahiy</title>
 <meta name="description" content="Sahiy dasturxon: 10–30 dekabr al-sahiy supermarketida har 200 000 so'mlik xaridga kupon, har kuni 21:00 da sovg'alar, 26–28 dekabr yirik sovg'alar.">
 <meta property="og:title" content="Sahiy dasturxon — dasturxoningizga baraka, uyingizga sovg'a">
@@ -10,10 +10,10 @@
 <meta property="og:image" content="assets/img/uchala-sovga.webp">
 <meta name="theme-color" content="#C92C35">
 <link rel="icon" href="assets/img/al-sahiy-simvol-qizil.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/Longreach-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/fonts/Longreach-Regular-web.otf" as="font" type="font/otf" crossorigin>
 <style>
-@font-face{font-family:"Longreach";src:url(assets/fonts/Longreach-Regular.otf) format("opentype");font-display:swap}
-@font-face{font-family:"Sausages";src:url(assets/fonts/Sausages-Regular.otf) format("opentype");font-display:swap}
+@font-face{font-family:"Longreach";src:url(assets/fonts/Longreach-Regular-web.otf) format("opentype");font-display:swap}
+@font-face{font-family:"Sausages";src:url(assets/fonts/Sausages-Regular-web.otf) format("opentype");font-display:swap}
 @font-face{font-family:"Rubik";src:url(assets/fonts/Rubik-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"Rubik";src:url(assets/fonts/Rubik-Medium.ttf) format("truetype");font-weight:500;font-display:swap}
 @font-face{font-family:"Rubik";src:url(assets/fonts/Rubik-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
@@ -24,7 +24,7 @@
   --m:5vw; --g:max(1vw,12px); --cols:12;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:calc(72px + env(safe-area-inset-top))}
 body{font-family:"Rubik",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5;font-size:clamp(15px,1.05vw,18px)}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
@@ -47,16 +47,17 @@ section{padding-block:calc(var(--m)*1.2)}
 .on-cream{background:var(--cream)}
 
 /* narx: Sausage, butun 3X, "000" 2X tepada, "so'm" X Rubik Medium */
-/* narx: Sausages (ichki ascent/descent 2em; glif 0.75em yuqori) — quti glif bilan aniq bir xil */
-.price{font-family:"Sausages",Impact,sans-serif;display:inline-flex;align-items:stretch;color:#fff;text-shadow:.06em .06em 0 var(--red-dark);font-size:var(--x,28px);white-space:nowrap;width:max-content;align-self:flex-start;margin-block:.35em .2em;line-height:1.5}
-.price b{font-weight:400;font-size:3em;line-height:1.5;margin-top:-.02em;margin-bottom:-.68em}
-.price .r{position:relative;display:flex;flex-direction:column;margin-left:.08em}
-.price sup{font-size:1.85em;line-height:1.5;margin-top:-.02em;margin-bottom:-.68em;vertical-align:baseline}
-.price i{position:absolute;left:.05em;bottom:-.14em;font-style:normal;font-family:"Rubik",sans-serif;font-weight:500;font-size:1em;line-height:1;text-shadow:none}
+/* narx: Sausages-web (win=hhea=typo: 1.1/0.1 — barcha brauzerda bir xil). Glif balandligi 0.735em.
+   Butun qism 3X, "000" 2X (1.85) tepasi bir chiziqda, "so'm" X Rubik — asos chizig'i butun qism bilan bir chiziqda */
+.price{font-family:"Sausages",Impact,sans-serif;display:inline-flex;align-items:flex-start;line-height:1;color:#fff;text-shadow:.06em .06em 0 var(--red-dark);font-size:var(--x,28px);white-space:nowrap;width:max-content;align-self:flex-start;margin-block:.35em .3em}
+.price b{display:block;font-weight:400;font-size:3em;line-height:1;margin-top:-.25em}
+.price .r{display:block;position:relative;margin-left:.08em}
+.price sup{display:block;font-size:1.85em;line-height:1;margin-top:-.25em;vertical-align:baseline}
+.price i{position:absolute;left:.05em;top:1.4075em;font-style:normal;font-family:"Rubik",sans-serif;font-weight:500;font-size:1em;line-height:1;text-shadow:none}
 .price.red{color:var(--red);text-shadow:.06em .06em 0 #F3C9CB}
 
 /* header */
-header{position:sticky;top:0;z-index:10;background:var(--red);color:#fff}
+header{position:sticky;top:0;z-index:10;background:var(--red);color:#fff;padding-top:env(safe-area-inset-top)}
 header .grid{align-items:center;height:64px}
 header .logo{grid-column:span 3}
 header .logo img{height:30px;width:auto}
