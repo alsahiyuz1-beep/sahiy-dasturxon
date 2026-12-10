@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sahiy dasturxon — Al-Sahiy</title>
-<meta name="description" content="Sahiy dasturxon: 10–30 dekabr Al-Sahiy supermarketida har 200 000 so'mlik xaridga kupon, har kuni 21:00 da sovg'alar, 26–28 dekabr yirik sovg'alar.">
+<title>Sahiy dasturxon — al-sahiy</title>
+<meta name="description" content="Sahiy dasturxon: 10–30 dekabr al-sahiy supermarketida har 200 000 so'mlik xaridga kupon, har kuni 21:00 da sovg'alar, 26–28 dekabr yirik sovg'alar.">
 <meta property="og:title" content="Sahiy dasturxon — dasturxoningizga baraka, uyingizga sovg'a">
-<meta property="og:description" content="10–30 dekabr · Al-Sahiy, G'azalkent. Har 200 000 so'mlik xaridga kupon.">
+<meta property="og:description" content="10–30 dekabr · al-sahiy, G'azalkent. Har 200 000 so'mlik xaridga kupon.">
 <meta property="og:image" content="assets/img/uchala-sovga.webp">
 <meta name="theme-color" content="#C92C35">
 <link rel="icon" href="assets/img/al-sahiy-simvol-qizil.svg" type="image/svg+xml">
@@ -20,7 +20,7 @@
 
 :root{
   --red:#C92C35; --red-dark:#600E14; --orange:#F48124; --cream:#FFF6EF; --ink:#2A1A1B; --mute:#7A6466; --line:#F1DEDC;
-  /* Al-Sahiy modulli panjara: hoshiya 5%, ustun orasi 1%, 12 ustun (mobil 6) */
+  /* al-sahiy modulli panjara: hoshiya 5%, ustun orasi 1%, 12 ustun (mobil 6) */
   --m:5vw; --g:max(1vw,12px); --cols:12;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -83,7 +83,7 @@ header nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px
 .cta-row .btn{margin:0}
 header .follow{display:inline-flex;align-items:center;gap:.45em;background:#fff;color:var(--red);border-radius:999px;padding:.5em 1em;text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap}
 header .right{grid-column:span 9;display:flex;justify-content:flex-end;align-items:center;gap:clamp(12px,2vw,36px)}
-.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7em;margin-top:1.6em}
+.socials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7em;margin-top:1.6em}
 .soc{display:flex;align-items:center;gap:.8em;background:#fff;color:var(--ink);border-radius:18px;padding:.9em 1.1em;text-decoration:none;transition:transform .15s}
 .soc:hover{transform:translateY(-2px)}
 .soc .ico{width:2em;height:2em;color:var(--red)}
@@ -163,11 +163,9 @@ footer .fsoc .ico{width:18px;height:18px}
 .dasturxon-img{grid-column:1/-1;border-radius:22px;overflow:hidden;margin-top:calc(var(--g)*3);aspect-ratio:21/8}
 .dasturxon-img img{width:100%;height:100%;object-fit:cover}
 
-/* QR + instagram */
-.share-text{grid-column:span 7;align-self:center}
-.share-qr{grid-column:9/span 4;align-self:center;background:#fff;border-radius:22px;padding:clamp(18px,1.8vw,30px);text-align:center;color:var(--ink)}
-.share-qr img{width:100%;image-rendering:pixelated}
-.share-qr p{font-size:.9em;margin-top:.6em;color:var(--mute);word-break:break-all}
+/* obuna + ijtimoiy tarmoqlar */
+.share-text{grid-column:1/-1}
+.share-text .lead{max-width:56ch}
 
 footer{background:var(--red-dark);color:#fff;padding-block:calc(var(--m)*.5);font-size:.9em}
 footer .grid{align-items:center}
@@ -185,7 +183,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
   .step:last-child{grid-column:1/-1}
   .prize{grid-column:span 4}
   .cal .day[data-from="30"]{grid-column:1/-1}
-  .socials{grid-template-columns:1fr}
+  .socials{grid-template-columns:repeat(2,minmax(0,1fr))}
   .day{grid-column:span 4}.day.wide{grid-column:span 8}
 }
 /* mobil: 6 ustun */
@@ -196,11 +194,10 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
   header .right{grid-column:span 3}
   .socials{grid-template-columns:1fr}
   footer .f2 .fsoc{margin:12px 0 0;display:flex}
-  .hero-text,.hero-img,.step,.prize,.prize:last-child,.step:last-child,.daily,.rules,.voucher,.share-text,.share-qr,.idea,.timer{grid-column:1/-1}
+  .hero-text,.hero-img,.step,.prize,.prize:last-child,.step:last-child,.daily,.rules,.voucher,.share-text,.idea,.timer{grid-column:1/-1}
   .hero-img{max-width:520px;justify-self:center}
   .fact{grid-column:span 3;min-height:96px}
   .day,.day.wide,.cal .day[data-from="30"]{grid-column:span 3}
-  .share-qr{max-width:320px;justify-self:center;width:100%}
   .dasturxon-img{aspect-ratio:4/3}
   footer .f1,footer .f2{grid-column:1/-1;text-align:left}
   .btn.ghost{margin-left:0;margin-top:.6em}
@@ -223,7 +220,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
 
 <header>
   <div class="grid">
-    <a class="logo" href="#" aria-label="Al-Sahiy"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></a>
+    <a class="logo" href="#" aria-label="al-sahiy"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></a>
     <div class="right">
       <nav>
         <a href="#qanday">Qanday qatnashaman</a>
@@ -243,10 +240,10 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
   <img class="heart-bg" src="assets/img/al-sahiy-simvol-oq.svg" alt="">
   <div class="grid">
     <div class="hero-text">
-      <span class="when">10–30 dekabr 2026 · Al-Sahiy, G'azalkent</span>
+      <span class="when">10–30 dekabr 2026 · al-sahiy, G'azalkent</span>
       <h1 class="h-display">Sahiy<br>dasturxon</h1>
       <p class="slogan">Dasturxoningizga baraka,<br>uyingizga sovg'a!</p>
-      <p class="lead">Yangi yil dasturxonida siz oilangizga sahiylik qilasiz. Al-Sahiy esa sizga sahiylik qiladi.</p>
+      <p class="lead">Yangi yil dasturxonida siz oilangizga sahiylik qilasiz. al-sahiy esa sizga sahiylik qiladi.</p>
       <div class="cta-row"><a class="btn" href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-live"/></svg>Jonli efirni kuzatish</a><a class="btn ghost" href="#qanday">Qanday qatnashaman?</a></div>
     </div>
     <div class="hero-img">
@@ -406,23 +403,19 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
   </div>
 </section>
 
-<!-- ULASHISH / QR -->
+<!-- OBUNA / IJTIMOIY TARMOQLAR -->
 <section class="on-red" id="ulashish">
   <div class="grid">
     <div class="share-text">
       <span class="tag">Efirni o'tkazib yubormang</span>
       <h2 class="h2">Obuna bo'ling va efirni kuzating</h2>
-      <p class="lead" style="margin-top:.8em">G'oliblar har kuni 21:00 da efirda e'lon qilinadi. Sahifani yaqinlaringizga ham ulashing — QR kodni skanerlang.</p>
+      <p class="lead" style="margin-top:.8em">G'oliblar har kuni 21:00 da efirda e'lon qilinadi. Obuna bo'ling — yangiliklar va g'oliblarni birinchilardan bo'lib bilasiz.</p>
       <div class="socials">
         <a class="soc ig" href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg><span><b>Instagram'da obuna bo'lish</b><small>@al_sahiyuz · jonli efir 21:00</small></span></a>
         <a class="soc" href="https://t.me/al_sahiyUZB" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span><b>Telegram kanal</b><small>@al_sahiyUZB</small></span></a>
-        <a class="soc" href="https://www.facebook.com/profile.php?id=61556144034583" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg><span><b>Facebook</b><small>Al-Sahiy sahifasi</small></span></a>
-        <a class="soc" href="https://maps.app.goo.gl/xz7z1r9mDHt3H8Rp8" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Do'kon manzili</b><small>Al-Sahiy, G'azalkent · xaritada</small></span></a>
+        <a class="soc" href="https://www.facebook.com/profile.php?id=61556144034583" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg><span><b>Facebook</b><small>al-sahiy sahifasi</small></span></a>
+        <a class="soc" href="https://maps.app.goo.gl/xz7z1r9mDHt3H8Rp8" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Do'kon manzili</b><small>al-sahiy, G'azalkent · xaritada</small></span></a>
       </div>
-    </div>
-    <div class="share-qr">
-      <img src="assets/img/qr.svg" alt="Sahiy dasturxon sahifasiga QR kod" width="300" height="300">
-      <p id="page-url">bikromov520-ops.github.io/sahiy-dasturxon</p>
     </div>
   </div>
 </section>
@@ -432,7 +425,7 @@ footer .f2{grid-column:span 8;text-align:right;opacity:.85}
 <footer>
   <div class="grid">
     <div class="f1"><img src="assets/img/al-sahiy-logotip-oq.svg" alt="al-sahiy"></div>
-    <div class="f2">"Sahiy dasturxon" · 10–30 dekabr 2026 · Al-Sahiy supermarketi, G'azalkent · #SahiyDasturxon<span class="fsoc"><a href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://t.me/al_sahiyUZB" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></a><a href="https://www.facebook.com/profile.php?id=61556144034583" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg></a><a href="https://maps.app.goo.gl/xz7z1r9mDHt3H8Rp8" target="_blank" rel="noopener" aria-label="Lokatsiya"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></a></span></div>
+    <div class="f2">"Sahiy dasturxon" · 10–30 dekabr 2026 · al-sahiy supermarketi, G'azalkent · #SahiyDasturxon<span class="fsoc"><a href="https://www.instagram.com/al_sahiyuz/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://t.me/al_sahiyUZB" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></a><a href="https://www.facebook.com/profile.php?id=61556144034583" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg></a><a href="https://maps.app.goo.gl/xz7z1r9mDHt3H8Rp8" target="_blank" rel="noopener" aria-label="Lokatsiya"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></a></span></div>
   </div>
 </footer>
 
