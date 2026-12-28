@@ -7,6 +7,6 @@
 - `dan` - qaysi kundan (yil-oy-kun). Keyingi qatorgacha amal qiladi, sana yozuvi o'zi chiqadi.
 - `holat` - ish vaqti "07:30 - 22:00" ko'rinishida (ochilish va yopilish ustunlariga o'zi bo'linadi) yoki yozuv ("Dam olish kuni").
 - `izoh` - sana tagidagi kichik yozuv, shart emas ("Ertaroq yopilamiz").
-- Oxirgi qator odatdagi ish vaqti hisoblanadi. Undan farq qilgan soat qalin chiqadi.
+- Oxirgi qator odatdagi ish vaqti hisoblanadi. Undan farq qilgan kunning izohi qalin chiqadi.
 
 `sarlavha` ichidagi `\n` - ikkinchi qatorga o'tish.

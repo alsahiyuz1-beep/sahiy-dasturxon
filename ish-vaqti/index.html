@@ -38,8 +38,8 @@ thead th+th{width:86px}
 tbody tr{height:66px;border-top:1px solid var(--c)}
 tbody th{font-size:18px;line-height:22px}
 tbody th small{display:block;font-size:15px;line-height:19px}
-td{font-size:22px}
-td.urgu{font-weight:800}
+td{font-size:22px;font-weight:500}
+tr.urgu small{font-weight:700}
 td[colspan]{font-size:21px}
 .har{margin-top:auto;font-size:21px;font-weight:800;line-height:1.15}
 .har b{display:block;font-size:clamp(92px,8vw,124px);font-weight:900;line-height:1;letter-spacing:-.06em;margin:-4px 0 .13em -4px}
@@ -125,8 +125,9 @@ function chiz(){
           const v = el('tr'), kun = th(sana(q.jadval,i),'row'), s = soat(r), izoh = r.izoh || (s && s.join() === odatiy.join() ? 'Odatdagi ish vaqti' : '');
           if(izoh) kun.append(el('small','',izoh));
           v.append(kun);
-          if(s) v.append(...s.map((c,n) => el('td',c !== odatiy[n] ? 'urgu' : '',c)));
-          else { const c = el('td','urgu',r.holat); c.colSpan = 2; v.append(c); }
+          if(!s || s.join() !== odatiy.join()) v.className = 'urgu';
+          if(s) v.append(...s.map(c => el('td','',c)));
+          else { const c = el('td','',r.holat); c.colSpan = 2; v.append(c); }
           return v;
         }));
         t.append(tepa,tb); d.append(t); return d;
