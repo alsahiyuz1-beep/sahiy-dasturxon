@@ -25,6 +25,13 @@
             { "dan": "2027-01-01", "holat": "10:00 dan" },
             { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
           ]
+        },
+        {
+          "nomi": "Paynet shaxobchasi",
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "22:00 gacha" },
+            { "dan": "2027-01-01", "sana": "1-yanvar", "holat": "10:00 dan" }
+          ]
         }
       ]
     },
