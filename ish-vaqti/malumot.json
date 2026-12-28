@@ -1,5 +1,5 @@
 {
-  "sarlavha": "Yangi yil kunlari ish vaqti",
+  "sarlavha": "al-sahiy oilasining Yangi yil ish vaqtlari",
   "tabrik": "Yangi yilingiz muborak!",
   "havolalar": [
     { "nomi": "Telegram", "manzil": "https://t.me/al_sahiyuzb" },
@@ -49,6 +49,19 @@
       ]
     },
     {
+      "brend": "konstovar",
+      "nomi": "KONSTOVAR",
+      "bolimlar": [
+        {
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2027-01-01", "holat": "Dam olish kuni" },
+            { "dan": "2027-01-04", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    },
+    {
       "brend": "apteka",
       "nomi": "Apteka",
       "bolimlar": [
@@ -70,19 +83,6 @@
             { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
             { "dan": "2027-01-01", "holat": "10:00 dan" },
             { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
-          ]
-        }
-      ]
-    },
-    {
-      "brend": "konstovar",
-      "nomi": "KONSTOVAR",
-      "bolimlar": [
-        {
-          "jadval": [
-            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
-            { "dan": "2027-01-01", "holat": "Dam olish kuni" },
-            { "dan": "2027-01-04", "holat": "Odatdagi ish vaqti" }
           ]
         }
       ]

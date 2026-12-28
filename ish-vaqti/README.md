@@ -1,4 +1,4 @@
-# Yangi yil kunlari ish vaqti
+# al-sahiy oilasining Yangi yil ish vaqtlari
 
 - Sahifa: https://alsahiyuz1-beep.github.io/sahiy-dasturxon/ish-vaqti/
 - Hamma matn va vaqtlar `malumot.json` faylida. Faqat shu fayl tahrirlanadi, sahifa 1-2 daqiqada yangilanadi.
