@@ -1,0 +1,104 @@
+{
+  "sarlavha": "Yangi yil kunlari ish vaqti",
+  "tabrik": "Yangi yilingiz muborak!",
+  "havolalar": [
+    { "nomi": "Telegram", "manzil": "https://t.me/al_sahiyuzb" },
+    { "nomi": "Instagram", "manzil": "https://www.instagram.com/al_sahiyuz" }
+  ],
+  "dokonlar": [
+    {
+      "brend": "al-sahiy",
+      "nomi": "al-sahiy",
+      "bolimlar": [
+        {
+          "nomi": "1-qavat",
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "22:00 gacha" },
+            { "dan": "2027-01-01", "holat": "10:00 dan" },
+            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+          ]
+        },
+        {
+          "nomi": "2-qavat",
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2027-01-01", "holat": "10:00 dan" },
+            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    },
+    {
+      "brend": "sahiy-non",
+      "nomi": "sahiy non",
+      "ustki": "Har kuni",
+      "doim": "24/7",
+      "izoh": "Dam olishsiz ishlaydi"
+    },
+    {
+      "brend": "sahiy-taom",
+      "nomi": "SAHIY TAOM",
+      "bolimlar": [
+        {
+          "jadval": [
+            { "dan": "2026-12-30", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2026-12-31", "holat": "Dam olish kuni" },
+            { "dan": "2027-01-04", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    },
+    {
+      "brend": "apteka",
+      "nomi": "Apteka",
+      "bolimlar": [
+        {
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "20:00 gacha" },
+            { "dan": "2027-01-01", "holat": "Dam olish kuni" },
+            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    },
+    {
+      "brend": "texnomir",
+      "nomi": "TEXNOMIR",
+      "bolimlar": [
+        {
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2027-01-01", "holat": "10:00 dan" },
+            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    },
+    {
+      "brend": "konstovar",
+      "nomi": "KONSTOVAR",
+      "bolimlar": [
+        {
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2027-01-01", "holat": "Dam olish kuni" },
+            { "dan": "2027-01-04", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    },
+    {
+      "brend": "xoztovar",
+      "nomi": "XOZTOVAR",
+      "bolimlar": [
+        {
+          "jadval": [
+            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2027-01-01", "holat": "Dam olish kuni" },
+            { "dan": "2027-01-05", "holat": "Odatdagi ish vaqti" }
+          ]
+        }
+      ]
+    }
+  ]
+}

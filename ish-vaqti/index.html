@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yangi yil ish vaqti - al-sahiy</title>
+<meta name="claude:search" content="al-sahiy oilasidagi do'konlar va restoranning Yangi yil kunlaridagi ish vaqti: al-sahiy, sahiy non, SAHIY TAOM, Apteka, TEXNOMIR, KONSTOVAR, XOZTOVAR. Har brend o'z rangidagi blokda, ichida logo va sanalar bo'yicha oddiy qatorlar. Bayram ish jadvali, holiday opening hours.">
+<meta name="description" content="Yangi yil kunlarida al-sahiy do'konlari va restorani qanday ishlaydi.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="logo/ikona.svg" type="image/svg+xml">
+<link rel="preload" href="malumot.json" as="fetch" crossorigin>
+<style>
+@font-face{font-family:Rubik;src:url(shrift/rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Onest;src:url(shrift/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Roboto;src:url(shrift/roboto.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Hanken;src:url(shrift/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Nunito;src:url(shrift/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:Barlow;src:url(shrift/barlow.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--red:#C92C35;--x:max(2.4vw,20px)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--red);font:18px/1.3 Rubik,system-ui,sans-serif}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+
+h1{padding:clamp(26px,3.4vw,48px) var(--x);font-size:clamp(28px,9.7vw,82px);line-height:1;font-weight:800;display:flex;flex-wrap:wrap;gap:.12em .4em}
+h1 svg{height:1em;width:auto;max-width:100%;fill:currentColor;display:block}
+
+.oila{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.b{padding:32px var(--x) 34px;display:flex;flex-direction:column;gap:26px}
+.b h2{height:60px;display:flex;align-items:center;font-size:36px;line-height:1;font-weight:700}
+.b h2 img{display:block;height:var(--h);width:auto;max-width:100%}
+.b h3{font-size:24px;font-weight:700;line-height:1;margin-bottom:10px}
+.qs{display:grid;gap:30px var(--x)}
+dl div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-top:1px solid var(--c)}
+dt{white-space:nowrap;flex:none}
+dd{font-size:21px;font-weight:800;text-align:right;white-space:nowrap;color:var(--u,inherit)}
+dt,dd.odat{font-size:17px}dd.odat{font-weight:400;color:inherit}
+.har{margin-top:auto;font-size:21px;font-weight:800;line-height:1.15}
+.har b{display:block;font-size:clamp(92px,8vw,124px);font-weight:900;line-height:1;letter-spacing:-.06em;margin:-4px 0 .13em -4px}
+
+.al-sahiy{grid-column:span 2;background:var(--red);color:#fff;--c:#ffffff66;--h:46px}
+.al-sahiy .qs{grid-template-columns:1fr 1fr}
+.sahiy-non{background:linear-gradient(#FF6500 12%,#FF9A4D 52%,#FFE36A 84%,#FBF2DB);color:#5A2A1D;font-family:Hanken,Rubik,sans-serif;--h:60px}
+.sahiy-taom{background:#25004D;color:#fff;font-family:Onest,Rubik,sans-serif;--c:#ffffff4d;--h:54px;--u:#BC60FF}
+.sahiy-taom dd:not(.odat){font-size:20px;font-weight:700}
+.apteka{background:#218F6D;color:#fff;--c:#ffffff73}
+.apteka dt,.apteka dd.odat{font-size:17px;font-weight:600}
+.texnomir{background:#282828;color:#fff;font-family:Roboto,Rubik,sans-serif;--c:#ffffff4d;--h:25px;--u:#F15A24}
+.konstovar{background:#0082C3;color:#fff;font-family:Nunito,Rubik,sans-serif;--c:#ffffff73;--h:46px}
+.konstovar dt,.konstovar dd.odat{font-size:17px;font-weight:700}.konstovar dd{font-weight:900}
+.xoztovar{background:#1C3656;color:#F9F3EF;font-family:Barlow,Rubik,sans-serif;font-size:21px;--c:#F9F3EF4d;--u:#F7C04A}
+.xoztovar h2{font-size:46px}.xoztovar dd{font-size:25px;font-weight:700}.xoztovar dt,.xoztovar dd.odat{font-size:20px;font-weight:700}
+@media(max-width:1380px){.oila{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.oila,.al-sahiy .qs{grid-template-columns:minmax(0,1fr)}.al-sahiy{grid-column:auto}.b{padding-block:28px 26px;gap:20px}.b h2{height:auto}}
+
+footer{padding:clamp(28px,3.4vw,46px) var(--x);display:flex;flex-wrap:wrap;gap:10px 40px;align-items:center;justify-content:space-between}
+footer p{font-size:clamp(22px,2.2vw,30px);font-weight:700}
+footer nav{display:flex;gap:28px}
+footer a{color:inherit;min-height:44px;display:inline-flex;align-items:center;font-weight:500;text-underline-offset:5px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+
+.holat{min-height:46vh;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;padding:40px var(--x)}
+.holat img{width:110px;animation:urish 1s ease-in-out infinite alternate}
+@keyframes urish{from{transform:scale(.92)}}
+.holat button{font:700 18px Rubik,sans-serif;color:#fff;background:var(--red);border:0;border-radius:999px;min-height:50px;padding:0 26px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<h1 id="sarlavha" aria-label="Yangi yil kunlari ish vaqti"><svg viewBox="21 -740 7408 830" aria-hidden="true"><path d="M522 -689C527 -713 493 -707 475 -707H413C376 -708 356 -708 351 -708H341L274 -547L226 -700C215 -719 171 -713 156 -713H119C101 -714 87 -714 77 -714C58 -714 32 -712 21 -705C20 -700 26 -687 38 -668L188 -372L194 -80C197 -55 198 -30 199 -18C202 -7 205 -1 212 0C226 0 249 0 280 -1C311 -2 334 -3 348 -3C364 -3 373 -7 376 -14L368 -370ZM781 -703C759 -700 740 -700 724 -702C721 -699 716 -687 711 -665L688 -564C679 -518 671 -483 664 -458V-454C664 -453 659 -436 659 -435C610 -223 580 -87 572 -51C569 -33 566 -22 565 -17C564 -16 567 -13 574 -10C584 -7 605 -6 638 -6H659C710 -6 738 -11 745 -22L769 -128L800 -126L898 -129C907 -86 915 -54 920 -33L923 -20C930 -9 958 -4 1009 -4H1030C1060 -4 1080 -5 1090 -8C1097 -11 1100 -14 1099 -15L1051 -230L1043 -266L1036 -303L1019 -369L1008 -433C1008 -434 1003 -451 1003 -452V-456C996 -481 988 -516 978 -562C969 -608 961 -642 956 -663C951 -685 946 -697 943 -700ZM871 -256 795 -255 807 -312 821 -380 834 -438ZM1313 -326C1316 -326 1317 -325 1318 -324C1335 -290 1363 -239 1403 -172L1481 -40C1488 -25 1497 -4 1514 0C1517 1 1551 2 1614 2C1650 2 1669 -7 1670 -25C1670 -25 1672 -60 1672 -69V-72L1662 -670V-684C1657 -694 1645 -699 1626 -699C1610 -699 1574 -697 1558 -697C1550 -697 1524 -699 1515 -699H1513C1497 -699 1492 -698 1491 -682C1490 -673 1489 -660 1489 -643C1489 -640 1490 -623 1491 -593C1492 -563 1493 -546 1493 -543C1493 -540 1493 -531 1494 -516C1495 -501 1495 -492 1495 -489C1495 -483 1496 -462 1497 -427C1498 -392 1499 -367 1499 -352V-342L1496 -344C1476 -373 1444 -427 1401 -507C1358 -587 1319 -648 1285 -689C1280 -695 1269 -698 1250 -698H1247H1195C1194 -698 1189 -700 1188 -700H1182C1139 -700 1140 -690 1140 -659V-655V-617C1141 -593 1144 -546 1145 -513C1146 -496 1146 -480 1146 -465C1146 -440 1145 -420 1144 -404V-119C1145 -105 1146 -85 1146 -59V-27C1145 -26 1144 -24 1144 -21C1144 -10 1161 -6 1185 -2C1197 -1 1203 0 1204 0C1236 -3 1266 -4 1294 -4C1309 -4 1313 -1 1321 -12C1324 -37 1323 -91 1318 -172C1313 -254 1312 -305 1313 -326ZM2198 -368C2198 -379 2197 -387 2195 -393C2192 -408 2189 -415 2185 -416C2178 -416 2165 -417 2161 -417C2027 -424 1955 -423 1944 -414C1941 -411 1939 -403 1939 -390V-375C1939 -308 1944 -273 1954 -270C1955 -269 1957 -269 1960 -268H2029V-209V-205V-160C1976 -133 1934 -149 1904 -208C1877 -260 1867 -324 1873 -401C1879 -474 1897 -520 1928 -539C1953 -554 1982 -555 2015 -541C2049 -527 2076 -511 2096 -494C2121 -494 2139 -503 2151 -520L2152 -521V-522C2204 -588 2199 -597 2195 -605V-606C2152 -673 2078 -706 1973 -706C1915 -706 1866 -688 1825 -653C1784 -618 1755 -575 1738 -524C1721 -473 1712 -418 1712 -357V-354C1712 -233 1744 -128 1825 -57C1866 -22 1915 -5 1973 -5C2018 -5 2069 -6 2136 -26C2169 -36 2190 -49 2197 -65ZM2411 -681C2411 -688 2383 -692 2328 -692C2273 -693 2245 -691 2244 -688C2241 -684 2239 -672 2239 -652C2244 -303 2247 -122 2248 -111V-96C2248 -88 2248 -75 2249 -57C2250 -39 2251 -26 2250 -17C2250 -16 2253 -13 2260 -10C2271 -7 2290 -6 2316 -6H2337C2388 -6 2415 -11 2419 -22L2420 -34C2419 -84 2418 -157 2415 -253C2412 -350 2411 -422 2410 -469C2409 -516 2410 -587 2411 -681ZM3242 -689C3247 -713 3213 -707 3195 -707H3133C3096 -708 3076 -708 3071 -708H3061L2994 -547L2946 -700C2935 -719 2891 -713 2876 -713H2839C2821 -714 2807 -714 2797 -714C2778 -714 2752 -712 2741 -705C2740 -700 2746 -687 2758 -668L2908 -372L2914 -80C2917 -55 2918 -30 2919 -18C2922 -7 2925 -1 2932 0C2946 0 2969 0 3000 -1C3031 -2 3054 -3 3068 -3C3084 -3 3093 -7 3096 -14L3088 -370ZM3457 -681C3457 -688 3429 -692 3374 -692C3319 -693 3291 -691 3290 -688C3287 -684 3285 -672 3285 -652C3290 -303 3293 -122 3294 -111V-96C3294 -88 3294 -75 3295 -57C3296 -39 3297 -26 3296 -17C3296 -16 3299 -13 3306 -10C3317 -7 3336 -6 3362 -6H3383C3434 -6 3461 -11 3465 -22L3466 -34C3465 -84 3464 -157 3461 -253C3458 -350 3457 -422 3456 -469C3455 -516 3456 -587 3457 -681ZM3514 -13C3514 -6 3521 -2 3536 -2C3558 -6 3613 -7 3701 -4C3790 -1 3837 0 3844 0C3853 -11 3857 -35 3856 -74C3855 -113 3851 -139 3844 -152H3841L3839 -153L3710 -158H3696C3693 -221 3690 -318 3689 -449C3688 -580 3687 -659 3684 -688L3673 -695C3657 -699 3633 -698 3590 -695C3569 -694 3559 -694 3558 -694H3548C3530 -696 3509 -694 3506 -676V-662C3509 -610 3511 -516 3514 -379C3517 -243 3517 -121 3514 -13ZM4241 -1C4246 -1 4250 0 4254 2H4319C4322 1 4351 -3 4360 -8C4365 -11 4367 -16 4367 -22V-26L4366 -28C4366 -50 4365 -81 4364 -121L4361 -222C4364 -222 4369 -212 4378 -193C4389 -167 4400 -143 4411 -120C4414 -103 4427 -69 4448 -18C4449 -15 4454 -12 4463 -10L4527 -4H4606H4607C4634 -6 4647 -12 4648 -23V-25C4648 -26 4648 -27 4647 -30L4646 -34C4613 -103 4580 -165 4548 -222C4516 -279 4493 -318 4479 -340C4465 -363 4458 -376 4458 -381C4458 -380 4468 -394 4488 -424L4550 -520C4572 -554 4585 -574 4588 -581L4614 -630C4613 -632 4616 -639 4623 -652C4630 -665 4634 -674 4634 -679C4630 -700 4614 -700 4592 -700H4590L4477 -698C4470 -699 4463 -700 4456 -700C4432 -700 4424 -675 4418 -657C4409 -632 4399 -608 4386 -585C4379 -571 4368 -548 4354 -515H4352L4351 -532C4348 -564 4347 -586 4347 -599C4347 -602 4348 -624 4348 -625L4343 -675C4340 -690 4323 -699 4292 -700H4287C4261 -698 4206 -709 4177 -690L4178 -686C4179 -683 4179 -681 4179 -680C4182 -367 4187 -168 4192 -84C4193 -43 4195 -20 4197 -14C4198 -7 4205 -3 4218 -1ZM4889 -2C4892 -2 4904 -2 4925 -1H4972L5013 -4C5049 -7 5073 -14 5090 -26C5131 -52 5154 -130 5160 -260V-268L5161 -657C5161 -660 5160 -663 5159 -666C5150 -682 5151 -681 5143 -686C5139 -689 5134 -691 5128 -691H5054C5051 -692 5048 -693 5045 -693C5011 -693 4997 -690 4993 -675C4990 -666 4990 -664 4989 -647C4989 -638 4989 -631 4988 -626C4987 -620 4988 -585 4989 -521C4991 -457 4992 -390 4991 -321C4991 -252 4989 -205 4984 -182C4982 -157 4957 -148 4943 -147C4935 -147 4913 -148 4910 -148C4886 -148 4872 -163 4867 -194C4862 -225 4860 -300 4861 -419C4861 -485 4861 -560 4860 -644C4860 -668 4859 -682 4856 -687L4839 -698H4820C4809 -698 4785 -696 4776 -696C4764 -696 4733 -700 4721 -700C4682 -701 4691 -648 4691 -623C4688 -534 4688 -450 4692 -371L4694 -298C4695 -269 4695 -245 4695 -228C4696 -193 4701 -138 4710 -110C4719 -83 4738 -47 4765 -31C4792 -15 4834 -2 4889 -2ZM5374 -326C5377 -326 5378 -325 5379 -324C5396 -290 5424 -239 5464 -172L5542 -40C5549 -25 5558 -4 5575 0C5578 1 5612 2 5675 2C5711 2 5730 -7 5731 -25C5731 -25 5733 -60 5733 -69V-72L5723 -670V-684C5718 -694 5706 -699 5687 -699C5671 -699 5635 -697 5619 -697C5611 -697 5585 -699 5576 -699H5574C5558 -699 5553 -698 5552 -682C5551 -673 5550 -660 5550 -643C5550 -640 5551 -623 5552 -593C5553 -563 5554 -546 5554 -543C5554 -540 5554 -531 5555 -516C5556 -501 5556 -492 5556 -489C5556 -483 5557 -462 5558 -427C5559 -392 5560 -367 5560 -352V-342L5557 -344C5537 -373 5505 -427 5462 -507C5419 -587 5380 -648 5346 -689C5341 -695 5330 -698 5311 -698H5308H5256C5255 -698 5250 -700 5249 -700H5243C5200 -700 5201 -690 5201 -659V-655V-617C5202 -593 5205 -546 5206 -513C5207 -496 5207 -480 5207 -465C5207 -440 5206 -420 5205 -404V-119C5206 -105 5207 -85 5207 -59V-27C5206 -26 5205 -24 5205 -21C5205 -10 5222 -6 5246 -2C5258 -1 5264 0 5265 0C5297 -3 5327 -4 5355 -4C5370 -4 5374 -1 5382 -12C5385 -37 5384 -91 5379 -172C5374 -254 5373 -305 5374 -326ZM5781 -13C5781 -6 5788 -2 5803 -2C5825 -6 5880 -7 5968 -4C6057 -1 6104 0 6111 0C6120 -11 6124 -35 6123 -74C6122 -113 6118 -139 6111 -152H6108L6106 -153L5977 -158H5963C5960 -221 5957 -318 5956 -449C5955 -580 5954 -659 5951 -688L5940 -695C5924 -699 5900 -698 5857 -695C5836 -694 5826 -694 5825 -694H5815C5797 -696 5776 -694 5773 -676V-662C5776 -610 5778 -516 5781 -379C5784 -243 5784 -121 5781 -13ZM6381 -703C6359 -700 6340 -700 6324 -702C6321 -699 6316 -687 6311 -665L6288 -564C6279 -518 6271 -483 6264 -458V-454C6264 -453 6259 -436 6259 -435C6210 -223 6180 -87 6172 -51C6169 -33 6166 -22 6165 -17C6164 -16 6167 -13 6174 -10C6184 -7 6205 -6 6238 -6H6259C6310 -6 6338 -11 6345 -22L6369 -128L6400 -126L6498 -129C6507 -86 6515 -54 6520 -33L6523 -20C6530 -9 6558 -4 6609 -4H6630C6660 -4 6680 -5 6690 -8C6697 -11 6700 -14 6699 -15L6651 -230L6643 -266L6636 -303L6619 -369L6608 -433C6608 -434 6603 -451 6603 -452V-456C6596 -481 6588 -516 6578 -562C6569 -608 6561 -642 6556 -663C6551 -685 6546 -697 6543 -700ZM6471 -256 6395 -255 6407 -312 6421 -380 6434 -438ZM7028 -18C7036 1 7076 -5 7088 -5C7147 -5 7183 -8 7198 -14C7202 -19 7201 -30 7194 -45V-47L7193 -48C7157 -144 7127 -230 7115 -263C7104 -296 7096 -319 7088 -334C7155 -341 7200 -400 7204 -471C7207 -506 7204 -541 7196 -576C7180 -647 7127 -703 7060 -707C7013 -710 6908 -708 6745 -702C6742 -699 6741 -686 6741 -665C6741 -645 6742 -612 6744 -565C6747 -519 6748 -483 6747 -458C6748 -457 6748 -456 6748 -454V-435C6751 -412 6753 -390 6753 -371C6753 -166 6755 -48 6759 -16C6759 -15 6762 -13 6769 -10C6779 -7 6790 -6 6803 -6L6932 -9L6927 -248C6944 -209 6975 -145 6994 -100ZM6917 -450C6915 -470 6914 -505 6914 -555V-570L6917 -572H6919C6920 -572 6925 -573 6936 -574C6947 -575 6953 -576 6954 -576H6963C7013 -576 7039 -560 7042 -528C7053 -411 6994 -439 6954 -432H6943H6921L6917 -436ZM7420 -681C7420 -688 7392 -692 7337 -692C7282 -693 7254 -691 7253 -688C7250 -684 7248 -672 7248 -652C7253 -303 7256 -122 7257 -111V-96C7257 -88 7257 -75 7258 -57C7259 -39 7260 -26 7259 -17C7259 -16 7262 -13 7269 -10C7280 -7 7299 -6 7325 -6H7346C7397 -6 7424 -11 7428 -22L7429 -34C7428 -84 7427 -157 7424 -253C7421 -350 7420 -422 7419 -469C7418 -516 7419 -587 7420 -681Z"/></svg><svg viewBox="21 -740 3792 830" aria-hidden="true"><path d="M193 -681C193 -688 165 -692 110 -692C55 -693 27 -691 26 -688C23 -684 21 -672 21 -652C26 -303 29 -122 30 -111V-96C30 -88 30 -75 31 -57C32 -39 33 -26 32 -17C32 -16 35 -13 42 -10C53 -7 72 -6 98 -6H119C170 -6 197 -11 201 -22L202 -34C201 -84 200 -157 197 -253C194 -350 193 -422 192 -469C191 -516 192 -587 193 -681ZM326 -36C327 -36 338 -31 357 -20C385 -6 413 1 442 1C547 1 618 -38 657 -115C678 -156 682 -202 669 -252C656 -302 628 -342 587 -371C532 -410 484 -449 445 -488C428 -512 441 -549 472 -549C497 -549 519 -536 544 -513C557 -502 567 -494 574 -490C581 -487 587 -486 594 -486C599 -486 606 -494 614 -510C626 -526 645 -551 661 -586C669 -603 671 -615 667 -621C614 -685 523 -724 436 -713C364 -704 312 -678 281 -635C250 -592 243 -542 260 -485C277 -429 314 -378 371 -333C380 -326 393 -314 412 -297C431 -280 447 -267 459 -258C493 -232 511 -210 513 -191C515 -172 499 -162 466 -162C422 -158 377 -246 354 -248C348 -249 332 -241 306 -226L283 -211C276 -204 271 -200 267 -198L249 -181C244 -176 242 -168 242 -155C243 -144 245 -135 250 -127C263 -103 274 -86 281 -77C288 -68 303 -55 326 -36ZM1198 -689C1198 -708 1145 -702 1132 -702C1123 -702 1106 -701 1082 -698C1058 -695 1040 -695 1027 -696C1024 -693 1023 -680 1023 -659C1023 -639 1024 -606 1026 -559C1029 -513 1030 -477 1029 -452C1030 -451 1030 -450 1030 -448V-444L900 -442L893 -620C890 -667 887 -691 885 -692H875C871 -692 853 -692 821 -691H769C755 -691 717 -697 717 -674V-659C729 -449 734 -235 731 -16C731 -9 738 -5 753 -5C760 -5 772 -6 788 -7C804 -8 815 -9 822 -9C829 -9 837 -7 845 -7H863C866 -7 873 -9 885 -14C904 -19 907 -23 908 -44C908 -48 907 -63 905 -89C904 -115 903 -131 903 -136C904 -181 904 -236 903 -301C965 -304 1009 -305 1035 -306V-299C1039 -196 1041 -100 1041 -11C1041 -10 1044 -7 1051 -4C1062 -1 1083 0 1113 0H1134C1188 0 1217 -5 1221 -16V-29C1220 -64 1215 -161 1208 -322C1201 -483 1198 -605 1198 -689ZM1924 -6C1927 -9 1932 -21 1937 -43C1942 -64 1950 -98 1959 -144C1969 -190 1977 -225 1984 -250V-254C1984 -255 1989 -272 1989 -273L2000 -337L2017 -403L2024 -439L2032 -476L2044 -527C2047 -538 2051 -560 2056 -595L2060 -610L2071 -649L2084 -691C2085 -692 2082 -695 2075 -698C2065 -701 2043 -702 2009 -702H1988C1937 -702 1909 -697 1902 -686L1899 -673C1892 -645 1875 -570 1850 -448H1849L1813 -268L1786 -393L1774 -451L1724 -684C1717 -695 1686 -700 1631 -700H1610C1581 -700 1561 -699 1551 -696C1544 -693 1541 -690 1542 -689L1554 -647L1566 -608L1570 -593C1575 -558 1579 -536 1582 -525L1594 -474L1601 -437L1609 -401L1626 -335L1637 -271C1637 -270 1642 -253 1642 -252V-248C1649 -223 1657 -188 1666 -142L1689 -41C1694 -19 1699 -7 1702 -4C1718 -6 1737 -6 1760 -3L1924 -6ZM2342 -703C2320 -700 2301 -700 2285 -702C2282 -699 2277 -687 2272 -665L2249 -564C2240 -518 2232 -483 2225 -458V-454C2225 -453 2220 -436 2220 -435C2171 -223 2141 -87 2133 -51C2130 -33 2127 -22 2126 -17C2125 -16 2128 -13 2135 -10C2145 -7 2166 -6 2199 -6H2220C2271 -6 2299 -11 2306 -22L2330 -128L2361 -126L2459 -129C2468 -86 2476 -54 2481 -33L2484 -20C2491 -9 2519 -4 2570 -4H2591C2621 -4 2641 -5 2651 -8C2658 -11 2661 -14 2660 -15L2612 -230L2604 -266L2597 -303L2580 -369L2569 -433C2569 -434 2564 -451 2564 -452V-456C2557 -481 2549 -516 2539 -562C2530 -608 2522 -642 2517 -663C2512 -685 2507 -697 2504 -700ZM2432 -256 2356 -255 2368 -312 2382 -380 2395 -438ZM3148 -177C3148 -178 3148 -179 3149 -181L3150 -184C3159 -243 3164 -302 3164 -359C3164 -391 3160 -448 3151 -531C3146 -579 3127 -609 3087 -646C3068 -664 3048 -675 3029 -680C2934 -701 2852 -694 2783 -661C2777 -658 2772 -654 2769 -650C2760 -638 2749 -622 2737 -601L2735 -597L2733 -594C2728 -577 2718 -532 2713 -515L2702 -396C2702 -393 2702 -386 2701 -373V-350C2706 -244 2716 -167 2731 -120C2741 -91 2752 -69 2765 -54C2770 -49 2784 -39 2809 -24C2812 -23 2825 -16 2833 -13L2858 -7C2855 2 2852 10 2851 16C2843 49 2837 69 2834 77C2838 83 2847 82 2850 82L3128 87C3129 87 3130 86 3131 84L3133 82C3138 71 3145 48 3145 45L3150 32C3157 2 3160 -14 3158 -16H3062C3089 -32 3110 -57 3126 -92ZM2870 -421C2870 -426 2870 -436 2871 -449C2872 -462 2872 -471 2873 -475C2874 -483 2877 -509 2881 -514C2886 -519 2894 -534 2906 -537C2918 -541 2935 -545 2958 -545C2983 -545 2996 -497 2996 -401V-347C2996 -300 2995 -253 2995 -230V-212C2991 -172 2978 -156 2931 -156C2922 -156 2917 -157 2914 -159C2883 -182 2868 -261 2870 -394ZM3213 -710C3204 -710 3205 -666 3205 -653C3205 -643 3205 -627 3206 -605C3207 -583 3207 -566 3206 -554C3208 -551 3215 -550 3227 -550C3234 -549 3262 -549 3312 -549C3317 -340 3318 -161 3316 -14C3316 -7 3323 -3 3338 -3C3353 -3 3389 -7 3402 -7C3409 -7 3425 -5 3433 -5H3451C3454 -5 3462 -7 3473 -12C3493 -17 3497 -22 3496 -42C3494 -83 3493 -167 3492 -292L3489 -547H3492C3509 -547 3522 -548 3530 -550L3538 -549C3549 -548 3574 -551 3582 -551C3585 -551 3586 -554 3586 -560C3588 -573 3589 -589 3589 -610L3590 -630C3591 -641 3590 -656 3589 -675C3588 -694 3586 -705 3583 -707L3576 -708C3535 -709 3473 -708 3389 -707C3306 -706 3247 -707 3213 -710ZM3804 -681C3804 -688 3776 -692 3721 -692C3666 -693 3638 -691 3637 -688C3634 -684 3632 -672 3632 -652C3637 -303 3640 -122 3641 -111V-96C3641 -88 3641 -75 3642 -57C3643 -39 3644 -26 3643 -17C3643 -16 3646 -13 3653 -10C3664 -7 3683 -6 3709 -6H3730C3781 -6 3808 -11 3812 -22L3813 -34C3812 -84 3811 -157 3808 -253C3805 -350 3804 -422 3803 -469C3802 -516 3803 -587 3804 -681Z"/></svg></h1>
+<main>
+<div class="holat" id="holat" role="status"><img src="logo/ikona.svg" alt=""><span class="vh">Ish vaqtlari ochilmoqda</span></div>
+<div class="oila" id="oila" hidden></div>
+</main>
+<footer id="oxiri" hidden><p id="tabrik"></p><nav id="havolalar" aria-label="al-sahiy sahifalari"></nav></footer>
+
+<script>
+{
+// Hamma matn va ish vaqtlari shu fayldan olinadi. GitHub'da faqat shu fayl tahrirlanadi.
+const MANBA = 'malumot.json';
+const LOGO = {'al-sahiy':'al-sahiy-oq.svg','sahiy-non':'sahiy-non.png','sahiy-taom':'sahiy-taom.png','texnomir':'texnomir.png','konstovar':'konstovar.png'};
+const OY = ['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
+const $ = id => document.getElementById(id);
+const matn = s => String(s ?? '').replace(/([OoGg])'/g,'$1‘').replace(/'/g,'’').replace(/—/g,'-');
+const el = (t,c,s) => { const e = document.createElement(t); if(c) e.className = c; if(s != null) e.textContent = matn(s); return e; };
+const qism = d => d.split('-').map(Number);
+const kechagi = d => { const [y,m,k] = qism(d); return new Date(Date.UTC(y,m-1,k-1)).toISOString().slice(0,10); };
+const yoz = (d,qisqa) => { const [,m,k] = qism(d); return k+'-'+(qisqa ? OY[m-1].slice(0,3) : OY[m-1]); };
+
+// "31-dekabr", "1 - 3-yanvar", "31-dek - 3-yan", "2-yanvardan"
+function sana(j,i){
+  if(j[i].sana) return j[i].sana;
+  const a = j[i].dan; if(!j[i+1]) return yoz(a)+'dan';
+  const z = kechagi(j[i+1].dan);
+  return z === a ? yoz(a) : a.slice(0,7) === z.slice(0,7) ? qism(a)[2]+' - '+yoz(z) : yoz(a,1)+' - '+yoz(z,1);
+}
+
+let M;
+function chiz(){
+  const h = $('sarlavha');
+  if(M.sarlavha && M.sarlavha !== h.getAttribute('aria-label')){ h.removeAttribute('aria-label'); h.textContent = matn(M.sarlavha); }
+  $('tabrik').textContent = matn(M.tabrik);
+  $('havolalar').replaceChildren(...(M.havolalar||[]).filter(x => /^https:\/\//.test(x.manzil)).map(x => { const a = el('a','',x.nomi); a.href = x.manzil; a.target = '_blank'; a.rel = 'noopener'; return a; }));
+  $('oila').replaceChildren(...M.dokonlar.map(x => {
+    const s = el('section','b '+String(x.brend).replace(/[^a-z-]/g,'')), n = el('h2','',LOGO[x.brend] ? null : x.nomi);
+    if(LOGO[x.brend]){ const r = new Image(); r.src = 'logo/'+LOGO[x.brend]; r.alt = x.nomi; n.append(r); }
+    s.append(n);
+    if(x.doim){ const p = el('p','har',x.ustki); p.append(el('b','',x.doim), matn(x.izoh)); s.append(p); }
+    if(x.bolimlar){
+      const qs = el('div','qs');
+      qs.append(...x.bolimlar.map(q => {
+        const d = el('div'), l = el('dl'); if(q.nomi) d.append(el('h3','',q.nomi));
+        l.append(...q.jadval.map((r,i) => { const v = el('div'); v.append(el('dt','',sana(q.jadval,i)), el('dd',/^odat/i.test(r.holat) ? 'odat' : '',r.holat)); return v; }));
+        d.append(l); return d;
+      }));
+      s.append(qs);
+    }
+    return s;
+  }));
+  $('holat').hidden = true; $('oila').hidden = $('oxiri').hidden = false;
+}
+function xato(){
+  const t = el('button','','Qayta ochish'); t.type = 'button'; t.addEventListener('click',() => location.reload());
+  $('holat').replaceChildren(el('p','',"Ish vaqtlari ochilmadi. Internetni tekshirib, qayta oching."), t);
+}
+async function ol(){
+  try{
+    const j = await fetch(MANBA,{cache:'no-cache'}); if(!j.ok) throw Error(MANBA+': '+j.status);
+    const yangi = await j.json(); if(!yangi.dokonlar?.length) throw Error(MANBA+": do'konlar yo'q");
+    if(JSON.stringify(yangi) !== JSON.stringify(M)){ M = yangi; chiz(); }
+    try{ localStorage.setItem('ish-vaqti-2',JSON.stringify(yangi)); }catch{}
+  }catch(e){
+    console.error(e); if(M) return;
+    try{ M = JSON.parse(localStorage.getItem('ish-vaqti-2')); if(M) chiz(); }catch{ M = null; }
+    if(!M) xato();
+  }
+}
+ol();
+document.addEventListener('visibilitychange',() => { if(!document.hidden) ol(); });
+}
+</script>
+</body>
+</html>
