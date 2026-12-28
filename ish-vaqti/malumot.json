@@ -1,6 +1,6 @@
 {
-  "sarlavha": "al-sahiy oilasining Yangi yil ish vaqtlari",
-  "tabrik": "Yangi yilingiz muborak!",
+  "sarlavha": "al-sahiy oilasining\nYangi yil ish vaqtlari",
+  "tabrik": "Yangi yilingiz muborak! Dam olish kunlarini oila davrasida yaxshi o'tkazing!",
   "havolalar": [
     { "nomi": "Telegram", "manzil": "https://t.me/al_sahiyuzb" },
     { "nomi": "Instagram", "manzil": "https://www.instagram.com/al_sahiyuz" }
@@ -13,24 +13,25 @@
         {
           "nomi": "1-qavat",
           "jadval": [
-            { "dan": "2026-12-31", "holat": "22:00 gacha" },
-            { "dan": "2027-01-01", "holat": "10:00 dan" },
-            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2026-12-31", "holat": "07:30 - 22:00", "izoh": "Ertaroq yopilamiz" },
+            { "dan": "2027-01-01", "holat": "10:00 - 00:00", "izoh": "Kechroq ochilamiz" },
+            { "dan": "2027-01-02", "holat": "07:30 - 00:00" }
           ]
         },
         {
           "nomi": "2-qavat",
           "jadval": [
-            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
-            { "dan": "2027-01-01", "holat": "10:00 dan" },
-            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2026-12-31", "holat": "09:00 - 22:00" },
+            { "dan": "2027-01-01", "holat": "10:00 - 22:00", "izoh": "Kechroq ochilamiz" },
+            { "dan": "2027-01-02", "holat": "09:00 - 22:00" }
           ]
         },
         {
           "nomi": "Paynet shaxobchasi",
           "jadval": [
-            { "dan": "2026-12-31", "holat": "22:00 gacha" },
-            { "dan": "2027-01-01", "sana": "1-yanvar", "holat": "10:00 dan" }
+            { "dan": "2026-12-31", "holat": "09:00 - 22:00" },
+            { "dan": "2027-01-01", "holat": "10:00 - 22:00", "izoh": "Kechroq ochilamiz" },
+            { "dan": "2027-01-02", "holat": "09:00 - 22:00" }
           ]
         }
       ]
@@ -48,9 +49,9 @@
       "bolimlar": [
         {
           "jadval": [
-            { "dan": "2026-12-30", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2026-12-30", "holat": "07:00 - 22:00" },
             { "dan": "2026-12-31", "holat": "Dam olish kuni" },
-            { "dan": "2027-01-04", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2027-01-04", "holat": "07:00 - 22:00" }
           ]
         }
       ]
@@ -61,9 +62,9 @@
       "bolimlar": [
         {
           "jadval": [
-            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2026-12-31", "holat": "07:30 - 21:00" },
             { "dan": "2027-01-01", "holat": "Dam olish kuni" },
-            { "dan": "2027-01-04", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2027-01-04", "holat": "07:30 - 21:00" }
           ]
         }
       ]
@@ -74,9 +75,9 @@
       "bolimlar": [
         {
           "jadval": [
-            { "dan": "2026-12-31", "holat": "20:00 gacha" },
+            { "dan": "2026-12-31", "holat": "07:30 - 20:00", "izoh": "Ertaroq yopilamiz" },
             { "dan": "2027-01-01", "holat": "Dam olish kuni" },
-            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2027-01-02", "holat": "07:30 - 22:00" }
           ]
         }
       ]
@@ -87,9 +88,9 @@
       "bolimlar": [
         {
           "jadval": [
-            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
-            { "dan": "2027-01-01", "holat": "10:00 dan" },
-            { "dan": "2027-01-02", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2026-12-31", "holat": "09:00 - 21:00" },
+            { "dan": "2027-01-01", "holat": "10:00 - 21:00", "izoh": "Kechroq ochilamiz" },
+            { "dan": "2027-01-02", "holat": "09:00 - 21:00" }
           ]
         }
       ]
@@ -100,9 +101,9 @@
       "bolimlar": [
         {
           "jadval": [
-            { "dan": "2026-12-31", "holat": "Odatdagi ish vaqti" },
+            { "dan": "2026-12-31", "holat": "08:00 - 18:00" },
             { "dan": "2027-01-01", "holat": "Dam olish kuni" },
-            { "dan": "2027-01-05", "holat": "Odatdagi ish vaqti" }
+            { "dan": "2027-01-05", "holat": "08:00 - 18:00" }
           ]
         }
       ]

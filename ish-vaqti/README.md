@@ -5,4 +5,8 @@
 
 `jadval` qatori:
 - `dan` - qaysi kundan (yil-oy-kun). Keyingi qatorgacha amal qiladi, sana yozuvi o'zi chiqadi.
-- `holat` - yozuv ("22:00 gacha", "Dam olish kuni", "Odatdagi ish vaqti").
+- `holat` - ish vaqti "07:30 - 22:00" ko'rinishida (ochilish va yopilish ustunlariga o'zi bo'linadi) yoki yozuv ("Dam olish kuni").
+- `izoh` - sana tagidagi kichik yozuv, shart emas ("Ertaroq yopilamiz").
+- Oxirgi qator odatdagi ish vaqti hisoblanadi. Undan farq qilgan soat qalin chiqadi.
+
+`sarlavha` ichidagi `\n` - ikkinchi qatorga o'tish.
