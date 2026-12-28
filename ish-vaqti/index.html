@@ -8,7 +8,6 @@
 <meta name="description" content="al-sahiy, sahiy non, SAHIY TAOM, Apteka, TEXNOMIR, KONSTOVAR va XOZTOVAR Yangi yil kunlarida qanday ishlaydi.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="logo/ikona.svg" type="image/svg+xml">
-<link rel="preload" href="malumot.json" as="fetch" crossorigin>
 <style>
 @font-face{font-family:Rubik;src:url(shrift/rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:Onest;src:url(shrift/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -23,7 +22,7 @@ body{background:#fff;color:var(--red);font:18px/1.3 Rubik,system-ui,sans-serif}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 [hidden]{display:none!important}
 
-h1{padding:clamp(24px,3.4vw,48px) var(--x);font-size:min(7.2vw,80px);line-height:1.12;font-weight:800;letter-spacing:-.01em;white-space:pre}
+h1{padding:clamp(24px,3.4vw,48px) var(--x);font-size:min(7.2vw,80px);line-height:1.12;font-weight:800;letter-spacing:-.01em;white-space:pre-line}
 header{position:relative}
 .qor{position:absolute;right:var(--x);top:50%;height:min(76%,150px);transform:translateY(-50%);fill:none;stroke:var(--red);stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:1330px){.qor{height:9vw;top:clamp(22px,3vw,40px);transform:none}}
@@ -44,7 +43,7 @@ tbody th{font-size:18px}
 tbody th small{display:block;font-size:15px;line-height:1.25;margin-top:1px}
 td{font-size:22px;padding-left:14px}
 td.urgu{font-weight:800;color:var(--u,inherit)}
-td[colspan]{padding-left:0;font-size:21px}
+td[colspan]{padding-left:0;font-size:21px;white-space:normal}
 .har{margin-top:auto;font-size:21px;font-weight:800;line-height:1.15}
 .har b{display:block;font-size:clamp(92px,8vw,124px);font-weight:900;line-height:1;letter-spacing:-.06em;margin:-4px 0 .13em -4px}
 
